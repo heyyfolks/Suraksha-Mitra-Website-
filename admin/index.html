@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Editor — Suraksha Mitra Insurance Services</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- SETUP SCREEN (shown once, first time only) -->
+<div id="setupScreen" class="a-wrap a-login" style="display:none;">
+  <h1>🔧 One-Time Website Setup</h1>
+  <p>This connects the Editor to your website's storage (GitHub). You only need to do this once, on the device(s) you'll use to edit the site. Follow the numbered guide in your setup document to get the values below.</p>
+  <div class="a-card">
+    <div class="a-row">
+      <label>GitHub Username / Organisation</label>
+      <input id="setupOwner" placeholder="e.g. manojsrivastav">
+    </div>
+    <div class="a-row">
+      <label>Repository Name</label>
+      <input id="setupRepo" placeholder="e.g. suraksha-mitra-website">
+    </div>
+    <div class="a-row">
+      <label>Branch Name</label>
+      <input id="setupBranch" value="main">
+    </div>
+    <div class="a-row">
+      <label>Personal Access Token (kept only on this device)</label>
+      <input id="setupToken" type="password" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx">
+    </div>
+    <button class="a-btn a-btn-gold" onclick="saveSetup()">Connect & Continue</button>
+    <div id="setupStatus" class="a-status"></div>
+  </div>
+  <div class="a-help">Don't have these details yet? Open <b>README.md</b> in your website files — it has step-by-step screenshots-style instructions for creating your GitHub account, repository, and token.</div>
+</div>
+
+<!-- MAIN EDITOR -->
+<div id="editorScreen" style="display:none;">
+  <div class="a-topbar">
+    <div class="brand">🛡️ Suraksha Mitra — Website Editor</div>
+    <div class="actions">
+      <span id="repoTag" class="a-tag"></span>
+      <a href="../index.html" target="_blank" class="a-btn a-btn-outline a-btn-sm">👁 View Live Site</a>
+      <button class="a-btn a-btn-outline a-btn-sm" onclick="disconnect()">Disconnect</button>
+    </div>
+  </div>
+
+  <div class="a-wrap">
+    <div id="loadStatus" class="a-status">Loading your website content…</div>
+    <form id="editorForm" style="display:none;"></form>
+  </div>
+
+  <div class="a-save-bar">
+    <button type="button" class="a-btn a-btn-outline" onclick="reloadContent()">↺ Discard Changes</button>
+    <button type="button" class="a-btn a-btn-gold" onclick="saveContent()">💾 Save & Publish to Website</button>
+  </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
