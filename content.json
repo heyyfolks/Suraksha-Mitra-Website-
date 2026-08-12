@@ -1,0 +1,254 @@
+{
+  "site": {
+    "businessName": "Suraksha Mitra Insurance Services",
+    "tagline": "Your Trusted Insurance Partner Since Day One",
+    "ownerName": "Manoj Kumar Srivastav",
+    "phone": "7042664104",
+    "whatsapp": "917042664104",
+    "email": "m.k.s.9871@gmail.com",
+    "address": "Suraksha Mitra Insurance Services, Delhi NCR, India",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Delhi&output=embed",
+    "businessHours": "Mon - Sat: 9:00 AM - 8:00 PM | Sunday: 10:00 AM - 2:00 PM",
+    "logoText": "Suraksha Mitra",
+    "favicon": "🛡️",
+    "metaDescription": "Suraksha Mitra Insurance Services - Trusted advisor for LIC, Life, Health, Term, Child, Vehicle & Investment plans. Free consultation. Call or WhatsApp now.",
+    "socialLinks": {
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com",
+      "linkedin": "https://linkedin.com",
+      "youtube": "https://youtube.com"
+    }
+  },
+  "hero": {
+    "eyebrow": "20+ Years of Trusted Financial Protection",
+    "headline": "Secure Your Family's Future, Today.",
+    "subheadline": "Personal insurance guidance from Manoj Kumar Srivastav — LIC plans, Life & Health cover, Vehicle Insurance and Investment planning, tailored to your family with zero pressure and complete transparency.",
+    "trustLine": "1000+ Families Protected · Fast Claim Support · Free, No-Obligation Consultation",
+    "primaryButtonText": "Call Now",
+    "whatsappButtonText": "WhatsApp Us",
+    "consultButtonText": "Book Free Consultation",
+    "heroImage": "https://images.unsplash.com/photo-1611095970001-2fef7c95b0a2?q=80&w=1200&auto=format&fit=crop",
+    "badge1": "IRDAI Guided Advisory",
+    "badge2": "100% Transparent Process",
+    "badge3": "Fast Claim Assistance"
+  },
+  "urgency": {
+    "headline": "Don't Wait Until It's Too Late.",
+    "subtext": "Every day without cover is a day your family carries the risk alone. A 10-minute conversation today can protect the next 40 years.",
+    "buttonText": "Get Free Insurance Consultation"
+  },
+  "categories": {
+    "sectionTitle": "Insurance & Investment Plans",
+    "sectionSubtitle": "One trusted advisor for every policy your family will ever need.",
+    "items": [
+      {
+        "icon": "shield",
+        "title": "LIC Plans",
+        "desc": "Government-backed LIC policies suited to your goals and budget."
+      },
+      {
+        "icon": "heart",
+        "title": "Life Insurance",
+        "desc": "Financial protection for your loved ones, whatever happens."
+      },
+      {
+        "icon": "medical",
+        "title": "Health Insurance",
+        "desc": "Cover hospital bills without touching your savings."
+      },
+      {
+        "icon": "hospital",
+        "title": "Mediclaim",
+        "desc": "Comprehensive mediclaim policies for you and your family."
+      },
+      {
+        "icon": "term",
+        "title": "Term Insurance",
+        "desc": "Maximum life cover at the lowest possible premium."
+      },
+      {
+        "icon": "child",
+        "title": "Child Plans",
+        "desc": "Secure your child's education and future milestones."
+      },
+      {
+        "icon": "pension",
+        "title": "Pension Plans",
+        "desc": "A guaranteed income stream after your working years."
+      },
+      {
+        "icon": "retire",
+        "title": "Retirement Planning",
+        "desc": "Plan today for a stress-free, dignified retirement."
+      },
+      {
+        "icon": "bike",
+        "title": "Bike Insurance",
+        "desc": "Quick two-wheeler insurance with instant policy issue."
+      },
+      {
+        "icon": "car",
+        "title": "Car Insurance",
+        "desc": "Complete protection for your car, on-road and off."
+      },
+      {
+        "icon": "truck",
+        "title": "Commercial Vehicle Insurance",
+        "desc": "Reliable cover for business and commercial vehicles."
+      },
+      {
+        "icon": "travel",
+        "title": "Travel Insurance",
+        "desc": "Travel worry-free, at home or abroad."
+      },
+      {
+        "icon": "accident",
+        "title": "Personal Accident Insurance",
+        "desc": "Extra financial protection in case of accidental injury."
+      },
+      {
+        "icon": "invest",
+        "title": "Investment Plans (SIP)",
+        "desc": "Grow your wealth steadily with guided SIP investing."
+      },
+      {
+        "icon": "tax",
+        "title": "Tax Saving Plans",
+        "desc": "Save tax under Section 80C while you build your future."
+      }
+    ]
+  },
+  "benefits": {
+    "sectionTitle": "Why Families Choose Suraksha Mitra",
+    "sectionSubtitle": "Insurance is a promise. We make sure it's kept.",
+    "items": [
+      {
+        "icon": "bolt",
+        "title": "Fast Claim Assistance",
+        "desc": "We personally follow up on every claim until it's settled."
+      },
+      {
+        "icon": "person",
+        "title": "Personal Guidance",
+        "desc": "One-on-one advice, not a call centre script."
+      },
+      {
+        "icon": "badge",
+        "title": "Trusted Advisor",
+        "desc": "Years of relationships built on honesty, not just sales."
+      },
+      {
+        "icon": "gift",
+        "title": "Free Consultation",
+        "desc": "No fee, no obligation — just honest advice first."
+      },
+      {
+        "icon": "eye",
+        "title": "Transparent Process",
+        "desc": "Every clause explained in plain language before you sign."
+      },
+      {
+        "icon": "doc",
+        "title": "Quick Documentation",
+        "desc": "We handle the paperwork so you don't have to."
+      }
+    ]
+  },
+  "stats": {
+    "stat1Number": "1000+",
+    "stat1Label": "Families Protected",
+    "stat2Number": "15+",
+    "stat2Label": "Years of Trust",
+    "stat3Number": "700+",
+    "stat3Label": "Claims Assisted",
+    "stat4Number": "4.9/5",
+    "stat4Label": "Client Satisfaction"
+  },
+  "testimonials": {
+    "sectionTitle": "What Our Clients Say",
+    "sectionSubtitle": "Real families, real peace of mind.",
+    "items": [
+      {
+        "name": "Ramesh Gupta",
+        "role": "Business Owner, Delhi",
+        "text": "Manoj ji explained everything in simple terms and helped my family get the right health cover. No pressure, only honest advice.",
+        "rating": 5
+      },
+      {
+        "name": "Priya Sharma",
+        "role": "Working Professional",
+        "text": "My claim was settled faster than I expected because Suraksha Mitra followed up personally at every step. Truly grateful.",
+        "rating": 5
+      },
+      {
+        "name": "Anil & Sunita Verma",
+        "role": "Senior Citizens",
+        "text": "As senior citizens we were confused about mediclaim options. He patiently guided us to the right plan for our age and budget.",
+        "rating": 5
+      },
+      {
+        "name": "Rohit Malhotra",
+        "role": "Young Professional",
+        "text": "Got my term plan and car insurance both done in one visit. Simple, transparent, and quick documentation.",
+        "rating": 5
+      }
+    ]
+  },
+  "claimAssistance": {
+    "headline": "We Don't Just Sell Policies. We Stand By Your Claims.",
+    "subtext": "From filing paperwork to following up with the insurer, we personally support you through every step of the claims process — because a policy is only as good as the support behind it.",
+    "point1": "Dedicated claim follow-up till settlement",
+    "point2": "Help with documentation and hospital coordination",
+    "point3": "Direct access to your advisor, not a call centre"
+  },
+  "about": {
+    "sectionTitle": "About Suraksha Mitra Insurance Services",
+    "text": "Suraksha Mitra Insurance Services is led by Manoj Kumar Srivastav, a dedicated insurance advisor helping families, professionals, and business owners choose the right protection for their future. Our promise is simple: honest advice, transparent process, and support that continues well after the policy is issued — from LIC and life cover to health, vehicle, and investment planning under one trusted roof.",
+    "signatureName": "Manoj Kumar Srivastav",
+    "signatureRole": "Founder & Chief Insurance Advisor"
+  },
+  "faq": {
+    "sectionTitle": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Is the initial consultation really free?",
+        "a": "Yes, completely free. We first understand your needs and only then recommend a plan that fits your budget and goals."
+      },
+      {
+        "q": "Which insurance companies do you work with?",
+        "a": "We work with LIC and other leading, IRDAI-registered insurers to give you a genuine choice of the best-fit plan."
+      },
+      {
+        "q": "How do you help during claim settlement?",
+        "a": "We personally assist with documentation, coordinate with the insurer, and follow up until your claim is fully settled."
+      },
+      {
+        "q": "Can senior citizens get health insurance through you?",
+        "a": "Yes, we specialise in guiding senior citizens to suitable mediclaim and health plans, including those with pre-existing conditions."
+      },
+      {
+        "q": "How quickly can I get a vehicle insurance policy?",
+        "a": "Bike and car insurance can often be issued the same day once documents are shared with us."
+      },
+      {
+        "q": "Do I need to visit an office to buy a policy?",
+        "a": "Not necessarily — most of the process can be completed over a phone or WhatsApp consultation, with paperwork handled digitally."
+      }
+    ]
+  },
+  "callback": {
+    "sectionTitle": "Request a Free Callback",
+    "sectionSubtitle": "Share your details and Manoj Kumar Srivastav will personally call you back.",
+    "namePlaceholder": "Your Name",
+    "phonePlaceholder": "Your Phone Number",
+    "interestPlaceholder": "Which insurance are you interested in?",
+    "buttonText": "Request Callback"
+  },
+  "footer": {
+    "about": "Suraksha Mitra Insurance Services helps families and businesses across India choose the right insurance and investment plans with honest, personal guidance.",
+    "copyrightText": "© 2026 Suraksha Mitra Insurance Services. All Rights Reserved."
+  },
+  "legal": {
+    "disclaimer": "Suraksha Mitra Insurance Services acts as an insurance advisory service to assist clients in choosing suitable plans. Insurance is the subject matter of solicitation. Product names, logos, and brands mentioned belong to their respective insurers (including LIC of India) and are used for reference purposes only. Please read policy wordings, brochures, and terms and conditions carefully before purchasing any insurance or investment product. Premiums, benefits, and terms are subject to change by the respective insurer and are governed by IRDAI regulations."
+  }
+}
