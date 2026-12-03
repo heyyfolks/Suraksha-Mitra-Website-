@@ -19,6 +19,8 @@ let fileSha = null;    // GitHub file sha for content.json, needed to commit upd
 /* ---------------- Setup / connection ---------------- */
 
 function loadSetup(){
+  // Remove legacy persistent token storage from older editor versions.
+  localStorage.removeItem('sm-admin-config');
   const saved = sessionStorage.getItem('sm-admin-config');
   if(saved){
     ghConfig = JSON.parse(saved);
