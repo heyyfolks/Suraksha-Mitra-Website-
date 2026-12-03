@@ -295,6 +295,25 @@ function render(c){
               <option>Not Sure — Please Guide Me</option>
             </select>
           </div>
+          <div class="form-group"><label>Approximate cover you want to explore</label>
+            <select id="cbCover">
+              <option>Not sure — please guide me</option>
+              <option>Up to ₹10 lakh</option>
+              <option>₹10–25 lakh</option>
+              <option>₹25–50 lakh</option>
+              <option>₹50 lakh–₹1 crore</option>
+              <option>₹1 crore or more</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Preferred time to contact</label>
+            <select id="cbTime">
+              <option>Any convenient time</option>
+              <option>Morning</option>
+              <option>Afternoon</option>
+              <option>Evening</option>
+            </select>
+          </div>
+          <label class="lead-consent"><input type="checkbox" id="cbConsent" required> I agree to share these details with the advisor for this enquiry.</label>
           <button type="submit" class="btn btn-gold btn-block btn-lg">${icon('whatsapp')} ${c.callback.buttonText}</button>
           <p class="form-note">Clicking below opens WhatsApp with your details pre-filled to ${c.about.signatureName}.</p>
         </form>
@@ -306,7 +325,9 @@ function render(c){
     const name = document.getElementById('cbName').value;
     const phone = document.getElementById('cbPhone').value;
     const interest = document.getElementById('cbInterest').value;
-    const msg = `Hi ${c.about.signatureName}, I would like to discuss insurance options.\nName: ${name}\nPhone: ${phone}\nInterested In: ${interest}`;
+    const cover = document.getElementById('cbCover').value;
+    const contactTime = document.getElementById('cbTime').value;
+    const msg = `NEW WEBSITE ENQUIRY — SURAKSHA MITRA\nName: ${name}\nPhone: ${phone}\nInsurance need: ${interest}\nCover range: ${cover}\nPreferred contact time: ${contactTime}\nSource: Website\nPlease contact me to discuss options. I understand that policy eligibility and terms are decided by the insurer.`;
     window.open(waLink(c.site.whatsapp, msg), '_blank');
   });
 
