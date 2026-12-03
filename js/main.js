@@ -103,11 +103,13 @@ function render(c){
         </div>
       </div>
       <div class="hero-visual reveal in">
-        <div class="hero-photo-card"><img src="${c.hero.heroImage}" alt="Happy family protected by insurance" loading="lazy"></div>
-        <div class="hero-float-top">${icon('badge','icon-16')} Trusted Advisor</div>
+        <div class="hero-photo-card advisor-portrait-panel">
+          ${c.hero.heroImage ? `<img src="${c.hero.heroImage}" alt="Manoj Kumar Srivastava, insurance advisor" loading="eager">` : `<div class="advisor-initials" aria-label="Advisor portrait to be added">MS</div><div class="portrait-caption"><strong>Manoj Kumar Srivastava</strong><span>Insurance Advisor · Mandawali, Delhi</span></div>`}
+        </div>
+        <div class="hero-float-top">${icon('badge','icon-16')} Personal Guidance</div>
         <div class="hero-float-card">
           <div class="ic">${icon('check')}</div>
-          <div><strong>${c.stats.stat1Number} Families</strong><span>${c.stats.stat1Label}</span></div>
+          <div><strong>15 years</strong><span>Insurance experience</span></div>
         </div>
       </div>
     </div>`;
@@ -115,11 +117,10 @@ function render(c){
   // trust strip
   document.getElementById('trustStrip').innerHTML = `
     <div class="container">
-      <div class="trust-strip-item">${icon('shieldcheck')} IRDAI Guided Advisory</div>
-      <div class="trust-strip-item">${icon('bolt')} Fast Claim Support</div>
-      <div class="trust-strip-item">${icon('eye')} 100% Transparent</div>
-      <div class="trust-strip-item">${icon('gift')} Free Consultation</div>
-      <div class="trust-strip-item">${icon('badge')} 15+ Years of Trust</div>
+      <div class="trust-strip-item">${icon('shieldcheck')} LIC</div>
+      <div class="trust-strip-item">${icon('heart')} TATA AIG General Insurance</div>
+      <div class="trust-strip-item">${icon('medical')} Star Health</div>
+      <div class="trust-strip-item">${icon('person')} 15 years' experience</div>
     </div>`;
 
   // urgency
@@ -190,34 +191,31 @@ function render(c){
         </div>
         <a href="${telHref}" class="btn btn-navy btn-lg" style="margin-top:28px;">${icon('phone')} Talk to Us About Your Claim</a>
       </div>
-      <div class="claim-image reveal"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1000&auto=format&fit=crop" alt="Advisor assisting client with claim documentation" loading="lazy"></div>
+      <div class="claim-image claim-note-panel reveal"><div class="claim-note-icon">${icon('shieldcheck','icon-20')}</div><h3>Understand your policy. Know the process.</h3><p>Keep your policy schedule, wording and insurer contact details accessible. Ask us for guidance on the next step.</p></div>
     </div>`;
 
-  // testimonials
+  // Customer feedback — no invented reviews or ratings
   document.getElementById('testimonials').innerHTML = `
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">Success Stories</span>
+        <span class="eyebrow">Customer Feedback</span>
         <h2>${c.testimonials.sectionTitle}</h2>
         <p>${c.testimonials.sectionSubtitle}</p>
       </div>
-      <div class="testi-grid">
-        ${c.testimonials.items.map(t=>`
-          <div class="testi-card reveal">
-            <div class="stars">${'★'.repeat(t.rating)}${'☆'.repeat(5-t.rating)}</div>
-            <p class="quote">"${t.text}"</p>
-            <div class="testi-person">
-              <div class="testi-avatar">${t.name.charAt(0)}</div>
-              <div><strong>${t.name}</strong><span>${t.role}</span></div>
-            </div>
-          </div>`).join('')}
+      <div class="feedback-honesty reveal">
+        <div class="feedback-mark">${icon('heart')}</div>
+        <div><strong>Your experience matters.</strong><p>We are inviting customers to share genuine feedback. No customer names, ratings or testimonials are displayed here unless they are real and shared with permission.</p></div>
+        <a class="btn btn-outline" href="${waHref}" target="_blank" rel="noopener">Share feedback</a>
       </div>
     </div>`;
 
   // about
   document.getElementById('about').innerHTML = `
     <div class="container">
-      <div class="about-photo reveal"><img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1000&auto=format&fit=crop" alt="${c.about.signatureName}, insurance advisor" loading="lazy"></div>
+      <div class="about-photo advisor-about-panel reveal">
+        <div class="advisor-about-monogram">MS</div>
+        <div><strong>${c.about.signatureName}</strong><span>Insurance Advisor · Mandawali, Delhi</span></div>
+      </div>
       <div class="reveal">
         <span class="eyebrow">About Us</span>
         <h2>${c.about.sectionTitle}</h2>
