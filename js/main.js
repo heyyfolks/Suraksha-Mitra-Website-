@@ -340,10 +340,10 @@ function render(c){
           <div class="footer-brand"><span class="brand-mark">${c.site.favicon}</span>${c.site.logoText}</div>
           <p>${c.footer.about}</p>
           <div class="footer-social">
-            <a href="${c.site.socialLinks.facebook}" target="_blank" rel="noopener" aria-label="Facebook">${icon('fb','icon-16')}</a>
-            <a href="${c.site.socialLinks.instagram}" target="_blank" rel="noopener" aria-label="Instagram">${icon('ig','icon-16')}</a>
-            <a href="${c.site.socialLinks.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${icon('li','icon-16')}</a>
-            <a href="${c.site.socialLinks.youtube}" target="_blank" rel="noopener" aria-label="YouTube">${icon('yt','icon-16')}</a>
+            ${c.site.socialLinks.facebook ? `<a href="${c.site.socialLinks.facebook}" target="_blank" rel="noopener" aria-label="Facebook">${icon('fb','icon-16')}</a>` : ''}
+            ${c.site.socialLinks.instagram ? `<a href="${c.site.socialLinks.instagram}" target="_blank" rel="noopener" aria-label="Instagram">${icon('ig','icon-16')}</a>` : ''}
+            ${c.site.socialLinks.linkedin ? `<a href="${c.site.socialLinks.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${icon('li','icon-16')}</a>` : ''}
+            ${c.site.socialLinks.youtube ? `<a href="${c.site.socialLinks.youtube}" target="_blank" rel="noopener" aria-label="YouTube">${icon('yt','icon-16')}</a>` : ''}
           </div>
         </div>
         <div class="footer-col">
