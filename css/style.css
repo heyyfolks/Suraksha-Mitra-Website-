@@ -555,3 +555,8 @@ footer,.footer{background:#071a35}
  .feedback-honesty{padding:22px}
  .contact .container{grid-template-columns:1fr!important}
 }
+
+.lead-consent{display:flex;align-items:flex-start;gap:10px;margin:6px 0 18px;color:#53647c;font-size:.84rem;line-height:1.5}
+.lead-consent input{margin-top:4px;accent-color:#123b70;flex:0 0 auto}
+.form-card .form-group{margin-bottom:16px}
+.form-card .form-group input,.form-card .form-group select{width:100%;min-height:48px;background:#fff;color:#173456}
