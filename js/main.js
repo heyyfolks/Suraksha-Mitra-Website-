@@ -63,7 +63,7 @@ function render(c){
   if (ogDesc) ogDesc.setAttribute('content', c.site.metaDescription);
 
   const telHref = `tel:+91${c.site.phone}`;
-  const waHref = waLink(c.site.whatsapp, `Hi ${c.site.ownerName}, I would like a free insurance consultation from ${c.site.businessName}.`);
+  const waHref = waLink(c.site.whatsapp, `Hi ${c.site.ownerName}, I would like to discuss insurance options from ${c.site.businessName}.`);
 
   document.querySelectorAll('.js-tel').forEach(el=> el.href = telHref);
   document.querySelectorAll('.js-tel-text').forEach(el=> el.textContent = c.site.phone);
@@ -78,7 +78,6 @@ function render(c){
       <div class="topbar-left">
         <a href="${telHref}">${icon('phone','icon-16')} +91 ${c.site.phone}</a>
         <a href="mailto:${c.site.email}">${icon('mail','icon-16')} ${c.site.email}</a>
-        <span style="display:flex;align-items:center;gap:6px;">${icon('clock','icon-16')} ${c.site.businessHours}</span>
       </div>
       <a href="${waHref}" target="_blank" rel="noopener">${icon('whatsapp','icon-16')} Chat on WhatsApp</a>
     </div>`;
@@ -268,7 +267,6 @@ function render(c){
     "email": c.site.email,
     "address": c.site.address,
     "founder": c.site.ownerName,
-    "openingHours": c.site.businessHours
   };
   let bizScript = document.getElementById('bizSchema');
   if(!bizScript){ bizScript = document.createElement('script'); bizScript.type='application/ld+json'; bizScript.id='bizSchema'; document.head.appendChild(bizScript); }
@@ -282,9 +280,8 @@ function render(c){
         <h2>${c.callback.sectionTitle}</h2>
         <p>${c.callback.sectionSubtitle}</p>
         <ul class="callback-list">
-          <li>${icon('check','icon-16')} No spam, only a genuine callback</li>
+          <li>${icon('check','icon-16')} Your details are sent to the advisor via WhatsApp</li>
           <li>${icon('check','icon-16')} Guidance from ${c.about.signatureName} directly</li>
-          <li>${icon('check','icon-16')} Usually respond within a few hours</li>
         </ul>
       </div>
       <div class="form-card reveal">
@@ -308,7 +305,7 @@ function render(c){
     const name = document.getElementById('cbName').value;
     const phone = document.getElementById('cbPhone').value;
     const interest = document.getElementById('cbInterest').value;
-    const msg = `Hi ${c.about.signatureName}, I would like a free consultation.\nName: ${name}\nPhone: ${phone}\nInterested In: ${interest}`;
+    const msg = `Hi ${c.about.signatureName}, I would like to discuss insurance options.\nName: ${name}\nPhone: ${phone}\nInterested In: ${interest}`;
     window.open(waLink(c.site.whatsapp, msg), '_blank');
   });
 
@@ -326,7 +323,6 @@ function render(c){
         <div class="contact-row"><div class="ic">${icon('whatsapp')}</div><div><strong>WhatsApp</strong><span>+91 ${c.site.phone}</span></div></div>
         <div class="contact-row"><div class="ic">${icon('mail')}</div><div><strong>Email</strong><span>${c.site.email}</span></div></div>
         <div class="contact-row"><div class="ic">${icon('pin')}</div><div><strong>Address</strong><span>${c.site.address}</span></div></div>
-        <div class="contact-row"><div class="ic">${icon('clock')}</div><div><strong>Business Hours</strong><span>${c.site.businessHours}</span></div></div>
         <a href="${telHref}" class="btn btn-navy btn-block btn-lg">${icon('phone')} Call Now</a>
       </div>
       <div class="map-wrap reveal"><iframe src="${c.site.mapEmbedUrl}" loading="lazy" title="Location map"></iframe></div>
