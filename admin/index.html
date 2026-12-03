@@ -12,7 +12,7 @@
 <!-- SETUP SCREEN (shown once, first time only) -->
 <div id="setupScreen" class="a-wrap a-login" style="display:none;">
   <h1>🔧 One-Time Website Setup</h1>
-  <p>This connects the Editor to your website's storage (GitHub). You only need to do this once, on the device(s) you'll use to edit the site. Follow the numbered guide in your setup document to get the values below.</p>
+  <p>Connect the editor using a fine-grained GitHub token restricted to this repository (Contents: Read and write). The token is kept only for this browser session and is cleared when the session ends or you disconnect. Use a trusted device and never share the token.</p>
   <div class="a-card">
     <div class="a-row">
       <label>GitHub Username / Organisation</label>
@@ -27,7 +27,7 @@
       <input id="setupBranch" value="main">
     </div>
     <div class="a-row">
-      <label>Personal Access Token (kept only on this device)</label>
+      <label>Fine-grained Personal Access Token (session only)</label>
       <input id="setupToken" type="password" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx">
     </div>
     <button class="a-btn a-btn-gold" onclick="saveSetup()">Connect & Continue</button>
