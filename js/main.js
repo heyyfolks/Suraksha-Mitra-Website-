@@ -145,7 +145,7 @@ function render(c){
             <div class="cat-icon">${icon(it.icon)}</div>
             <h3>${it.title}</h3>
             <p>${it.desc}</p>
-            <a href="${waHref}" target="_blank" rel="noopener" class="learn">Ask about this ${icon('phone','icon-16')}</a>
+            <a href="${waLink(c.site.whatsapp, `Hi ${c.about.signatureName}, I would like to know more about ${it.title}. Please guide me on suitable options.`)}" target="_blank" rel="noopener" class="learn">Ask about this ${icon('phone','icon-16')}</a>
           </div>`).join('')}
       </div>
     </div>`;
@@ -368,7 +368,7 @@ function render(c){
           <h4>Quick Links</h4>
           <a href="#categories">Insurance Plans</a>
           <a href="#about">About Us</a>
-          <a href="#testimonials">Testimonials</a>
+          <a href="#testimonials">Customer Feedback</a>
           <a href="#faq">FAQ</a>
           <a href="#callback">Get Callback</a>
         </div>
