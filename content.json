@@ -6,249 +6,196 @@
     "phone": "7042664104",
     "whatsapp": "917042664104",
     "email": "m.k.s.9871@gmail.com",
-    "address": "Suraksha Mitra Insurance Services, Delhi NCR, India",
-    "mapEmbedUrl": "https://www.google.com/maps?q=Delhi&output=embed",
+    "address": "Mandawali, Delhi – 110092, India",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Mandawali%2C+Delhi+110092&output=embed",
     "businessHours": "Mon - Sat: 9:00 AM - 8:00 PM | Sunday: 10:00 AM - 2:00 PM",
     "logoText": "Suraksha Mitra",
     "favicon": "🛡️",
-    "metaDescription": "Suraksha Mitra Insurance Services - Trusted advisor for LIC, Life, Health, Term, Child, Vehicle & Investment plans. Free consultation. Call or WhatsApp now.",
+    "metaDescription": "Personal insurance guidance in Mandawali, Delhi. 15 years of experience with LIC, TATA AIG and Star Health. Speak with Manoj Kumar Srivastava.",
     "socialLinks": {
-      "facebook": "https://facebook.com",
-      "instagram": "https://instagram.com",
-      "linkedin": "https://linkedin.com",
-      "youtube": "https://youtube.com"
-    }
+      "facebook": "",
+      "instagram": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "agentCode": "0296912F",
+    "experienceYears": "15",
+    "insurerPartners": [
+      "Life Insurance Corporation of India (LIC)",
+      "TATA AIG General Insurance",
+      "Star Health and Allied Insurance"
+    ]
   },
   "hero": {
-    "eyebrow": "20+ Years of Trusted Financial Protection",
-    "headline": "Secure Your Family's Future, Today.",
-    "subheadline": "Personal insurance guidance from Manoj Kumar Srivastav — LIC plans, Life & Health cover, Vehicle Insurance and Investment planning, tailored to your family with zero pressure and complete transparency.",
-    "trustLine": "1000+ Families Protected · Fast Claim Support · Free, No-Obligation Consultation",
+    "eyebrow": "15 Years of Personal Insurance Guidance",
+    "headline": "Protection decisions deserve a human conversation.",
+    "subheadline": "Speak directly with Manoj Kumar Srivastava for clear, practical guidance on life, health and general insurance. Understand the cover, exclusions, premium and next steps before you decide.",
+    "trustLine": "LIC · TATA AIG · Star Health | Based in Mandawali, Delhi",
     "primaryButtonText": "Call Now",
     "whatsappButtonText": "WhatsApp Us",
     "consultButtonText": "Book Free Consultation",
-    "heroImage": "https://images.unsplash.com/photo-1611095970001-2fef7c95b0a2?q=80&w=1200&auto=format&fit=crop",
-    "badge1": "IRDAI Guided Advisory",
-    "badge2": "100% Transparent Process",
-    "badge3": "Fast Claim Assistance"
+    "heroImage": "",
+    "badge1": "15 Years' Experience",
+    "badge2": "Personal Guidance",
+    "badge3": "Clear Policy Explanations"
   },
   "urgency": {
-    "headline": "Don't Wait Until It's Too Late.",
-    "subtext": "Every day without cover is a day your family carries the risk alone. A 10-minute conversation today can protect the next 40 years.",
+    "headline": "Choose cover with clarity, not pressure.",
+    "subtext": "Tell us about your family, health or business needs. We’ll help you understand suitable options, important exclusions and the questions to ask before applying.",
     "buttonText": "Get Free Insurance Consultation"
   },
   "categories": {
-    "sectionTitle": "Insurance & Investment Plans",
-    "sectionSubtitle": "One trusted advisor for every policy your family will ever need.",
+    "sectionTitle": "Insurance guidance for life's important needs",
+    "sectionSubtitle": "Explore the types of cover we can discuss. Availability and terms depend on the insurer and the specific product.",
     "items": [
       {
         "icon": "shield",
-        "title": "LIC Plans",
-        "desc": "Government-backed LIC policies suited to your goals and budget."
+        "title": "LIC Life Insurance Plans",
+        "desc": "Discuss eligible LIC life insurance and savings-linked products. Benefits and guarantees depend on the selected policy wording."
       },
       {
         "icon": "heart",
-        "title": "Life Insurance",
-        "desc": "Financial protection for your loved ones, whatever happens."
+        "title": "Life & Term Insurance",
+        "desc": "Understand life cover options, sum assured, premium commitments, exclusions and underwriting requirements."
       },
       {
         "icon": "medical",
         "title": "Health Insurance",
-        "desc": "Cover hospital bills without touching your savings."
+        "desc": "Explore individual and family health cover, waiting periods, room limits, co-payments and exclusions."
       },
       {
         "icon": "hospital",
         "title": "Mediclaim",
-        "desc": "Comprehensive mediclaim policies for you and your family."
-      },
-      {
-        "icon": "term",
-        "title": "Term Insurance",
-        "desc": "Maximum life cover at the lowest possible premium."
-      },
-      {
-        "icon": "child",
-        "title": "Child Plans",
-        "desc": "Secure your child's education and future milestones."
-      },
-      {
-        "icon": "pension",
-        "title": "Pension Plans",
-        "desc": "A guaranteed income stream after your working years."
-      },
-      {
-        "icon": "retire",
-        "title": "Retirement Planning",
-        "desc": "Plan today for a stress-free, dignified retirement."
-      },
-      {
-        "icon": "bike",
-        "title": "Bike Insurance",
-        "desc": "Quick two-wheeler insurance with instant policy issue."
+        "desc": "Discuss hospitalisation cover and policy conditions offered by the relevant health insurer."
       },
       {
         "icon": "car",
-        "title": "Car Insurance",
-        "desc": "Complete protection for your car, on-road and off."
+        "title": "Motor & General Insurance",
+        "desc": "Guidance on motor and other general insurance needs, subject to insurer product availability."
       },
       {
-        "icon": "truck",
-        "title": "Commercial Vehicle Insurance",
-        "desc": "Reliable cover for business and commercial vehicles."
+        "icon": "child",
+        "title": "Child & Family Planning",
+        "desc": "Review insurance options designed around education, family protection and long-term goals."
       },
       {
-        "icon": "travel",
-        "title": "Travel Insurance",
-        "desc": "Travel worry-free, at home or abroad."
+        "icon": "pension",
+        "title": "Retirement & Pension Products",
+        "desc": "Understand available retirement-oriented insurance products, payouts, conditions and risks."
       },
       {
         "icon": "accident",
-        "title": "Personal Accident Insurance",
-        "desc": "Extra financial protection in case of accidental injury."
-      },
-      {
-        "icon": "invest",
-        "title": "Investment Plans (SIP)",
-        "desc": "Grow your wealth steadily with guided SIP investing."
-      },
-      {
-        "icon": "tax",
-        "title": "Tax Saving Plans",
-        "desc": "Save tax under Section 80C while you build your future."
+        "title": "Personal Accident Cover",
+        "desc": "Explore accident-related protection and understand definitions, benefits and exclusions."
       }
     ]
   },
   "benefits": {
-    "sectionTitle": "Why Families Choose Suraksha Mitra",
-    "sectionSubtitle": "Insurance is a promise. We make sure it's kept.",
+    "sectionTitle": "What you can expect from Suraksha Mitra",
+    "sectionSubtitle": "A personal, transparent process from first conversation to after-sales guidance.",
     "items": [
       {
-        "icon": "bolt",
-        "title": "Fast Claim Assistance",
-        "desc": "We personally follow up on every claim until it's settled."
-      },
-      {
         "icon": "person",
-        "title": "Personal Guidance",
-        "desc": "One-on-one advice, not a call centre script."
-      },
-      {
-        "icon": "badge",
-        "title": "Trusted Advisor",
-        "desc": "Years of relationships built on honesty, not just sales."
-      },
-      {
-        "icon": "gift",
-        "title": "Free Consultation",
-        "desc": "No fee, no obligation — just honest advice first."
+        "title": "Speak to your advisor",
+        "desc": "Direct discussion with Manoj Kumar Srivastava, not an anonymous call centre."
       },
       {
         "icon": "eye",
-        "title": "Transparent Process",
-        "desc": "Every clause explained in plain language before you sign."
+        "title": "Understand before you buy",
+        "desc": "We explain key benefits, exclusions, waiting periods and premium commitments in plain language."
       },
       {
         "icon": "doc",
-        "title": "Quick Documentation",
-        "desc": "We handle the paperwork so you don't have to."
+        "title": "Help with documentation",
+        "desc": "Guidance on application information and documents required by the insurer."
+      },
+      {
+        "icon": "badge",
+        "title": "15 years of experience",
+        "desc": "Insurance advisory experience stated by the advisor; insurer appointment and product eligibility should be verified."
+      },
+      {
+        "icon": "heart",
+        "title": "After-sales guidance",
+        "desc": "Help understanding policy servicing steps and how to approach the insurer for claims."
+      },
+      {
+        "icon": "gift",
+        "title": "Initial discussion",
+        "desc": "Ask questions and understand the process before deciding whether to proceed."
       }
     ]
   },
   "stats": {
-    "stat1Number": "1000+",
-    "stat1Label": "Families Protected",
-    "stat2Number": "15+",
-    "stat2Label": "Years of Trust",
-    "stat3Number": "700+",
-    "stat3Label": "Claims Assisted",
-    "stat4Number": "4.9/5",
-    "stat4Label": "Client Satisfaction"
+    "stat1Number": "15",
+    "stat1Label": "Years of Experience",
+    "stat2Number": "3",
+    "stat2Label": "Insurer Relationships Stated",
+    "stat3Number": "Delhi",
+    "stat3Label": "Mandawali Office",
+    "stat4Number": "1:1",
+    "stat4Label": "Personal Guidance"
   },
   "testimonials": {
-    "sectionTitle": "What Our Clients Say",
-    "sectionSubtitle": "Real families, real peace of mind.",
-    "items": [
-      {
-        "name": "Ramesh Gupta",
-        "role": "Business Owner, Delhi",
-        "text": "Manoj ji explained everything in simple terms and helped my family get the right health cover. No pressure, only honest advice.",
-        "rating": 5
-      },
-      {
-        "name": "Priya Sharma",
-        "role": "Working Professional",
-        "text": "My claim was settled faster than I expected because Suraksha Mitra followed up personally at every step. Truly grateful.",
-        "rating": 5
-      },
-      {
-        "name": "Anil & Sunita Verma",
-        "role": "Senior Citizens",
-        "text": "As senior citizens we were confused about mediclaim options. He patiently guided us to the right plan for our age and budget.",
-        "rating": 5
-      },
-      {
-        "name": "Rohit Malhotra",
-        "role": "Young Professional",
-        "text": "Got my term plan and car insurance both done in one visit. Simple, transparent, and quick documentation.",
-        "rating": 5
-      }
-    ]
+    "sectionTitle": "A relationship built on clarity",
+    "sectionSubtitle": "We are collecting verified customer feedback. We do not publish invented reviews or ratings.",
+    "items": []
   },
   "claimAssistance": {
-    "headline": "We Don't Just Sell Policies. We Stand By Your Claims.",
-    "subtext": "From filing paperwork to following up with the insurer, we personally support you through every step of the claims process — because a policy is only as good as the support behind it.",
-    "point1": "Dedicated claim follow-up till settlement",
-    "point2": "Help with documentation and hospital coordination",
-    "point3": "Direct access to your advisor, not a call centre"
+    "headline": "Support that continues after the policy discussion.",
+    "subtext": "Understand the insurer's process, required documents and where to raise a service or claim request. Claim decisions are made by the insurer under the policy terms.",
+    "point1": "Guidance on documents and claim intimation steps",
+    "point2": "Help understanding insurer communication and requirements",
+    "point3": "Final claim decision remains with the insurer"
   },
   "about": {
-    "sectionTitle": "About Suraksha Mitra Insurance Services",
-    "text": "Suraksha Mitra Insurance Services is led by Manoj Kumar Srivastav, a dedicated insurance advisor helping families, professionals, and business owners choose the right protection for their future. Our promise is simple: honest advice, transparent process, and support that continues well after the policy is issued — from LIC and life cover to health, vehicle, and investment planning under one trusted roof.",
-    "signatureName": "Manoj Kumar Srivastav",
-    "signatureRole": "Founder & Chief Insurance Advisor"
+    "sectionTitle": "Meet your insurance advisor",
+    "text": "Manoj Kumar Srivastava has 15 years of experience in insurance advisory. Suraksha Mitra provides personal guidance for customers exploring LIC life insurance, TATA AIG general and health-related insurance options, and Star Health policies. The aim is simple: help customers understand what they are considering, including benefits, exclusions, premium commitments and the insurer's process, so they can make an informed decision.",
+    "signatureName": "Manoj Kumar Srivastava",
+    "signatureRole": "Insurance Advisor | 15 Years' Experience"
   },
   "faq": {
     "sectionTitle": "Frequently Asked Questions",
     "items": [
       {
-        "q": "Is the initial consultation really free?",
-        "a": "Yes, completely free. We first understand your needs and only then recommend a plan that fits your budget and goals."
+        "q": "Which insurers are associated with Suraksha Mitra?",
+        "a": "The advisor has stated associations with LIC, TATA AIG General Insurance and Star Health and Allied Insurance. Please confirm the current appointment, product availability and authorised selling status for the specific product before proceeding."
       },
       {
-        "q": "Which insurance companies do you work with?",
-        "a": "We work with LIC and other leading, IRDAI-registered insurers to give you a genuine choice of the best-fit plan."
+        "q": "Is the consultation a commitment to buy?",
+        "a": "No. You can ask questions and understand available options before deciding whether to apply."
       },
       {
-        "q": "How do you help during claim settlement?",
-        "a": "We personally assist with documentation, coordinate with the insurer, and follow up until your claim is fully settled."
+        "q": "Can I get ₹1 crore life cover?",
+        "a": "A ₹1 crore sum assured may be available for eligible applicants, depending on age, income, health, insurer underwriting, product rules and documentation. It is not guaranteed."
       },
       {
-        "q": "Can senior citizens get health insurance through you?",
-        "a": "Yes, we specialise in guiding senior citizens to suitable mediclaim and health plans, including those with pre-existing conditions."
+        "q": "Do you provide mutual fund SIPs?",
+        "a": "This website currently focuses on insurance guidance. LIC insurance products are not the same as mutual fund SIPs. Mutual fund distribution requires the relevant registration and authorisation."
       },
       {
-        "q": "How quickly can I get a vehicle insurance policy?",
-        "a": "Bike and car insurance can often be issued the same day once documents are shared with us."
+        "q": "Who decides whether a policy is issued or a claim is paid?",
+        "a": "The insurance company makes underwriting, policy issuance and claim decisions under its product rules and policy wording."
       },
       {
-        "q": "Do I need to visit an office to buy a policy?",
-        "a": "Not necessarily — most of the process can be completed over a phone or WhatsApp consultation, with paperwork handled digitally."
+        "q": "Where is the office?",
+        "a": "Suraksha Mitra is based in Mandawali, Delhi – 110092. Please call before visiting to confirm the exact meeting location."
       }
     ]
   },
   "callback": {
-    "sectionTitle": "Request a Free Callback",
-    "sectionSubtitle": "Share your details and Manoj Kumar Srivastav will personally call you back.",
+    "sectionTitle": "Talk through your insurance needs",
+    "sectionSubtitle": "Share your name, phone number and the type of cover you want to discuss. Manoj will contact you directly.",
     "namePlaceholder": "Your Name",
     "phonePlaceholder": "Your Phone Number",
     "interestPlaceholder": "Which insurance are you interested in?",
     "buttonText": "Request Callback"
   },
   "footer": {
-    "about": "Suraksha Mitra Insurance Services helps families and businesses across India choose the right insurance and investment plans with honest, personal guidance.",
+    "about": "Personal insurance guidance in Mandawali, Delhi, with 15 years of experience stated by the advisor. Product availability and terms are determined by each insurer.",
     "copyrightText": "© 2026 Suraksha Mitra Insurance Services. All Rights Reserved."
   },
   "legal": {
-    "disclaimer": "Suraksha Mitra Insurance Services acts as an insurance advisory service to assist clients in choosing suitable plans. Insurance is the subject matter of solicitation. Product names, logos, and brands mentioned belong to their respective insurers (including LIC of India) and are used for reference purposes only. Please read policy wordings, brochures, and terms and conditions carefully before purchasing any insurance or investment product. Premiums, benefits, and terms are subject to change by the respective insurer and are governed by IRDAI regulations."
+    "disclaimer": "Suraksha Mitra provides insurance-related information and assistance in relation to products offered by insurers. Insurance is the subject matter of solicitation. The advisor's appointment, authorisation and eligibility for each insurer and product must be confirmed before solicitation. All policy issuance, underwriting, premiums, benefits, exclusions and claim decisions are subject to the insurer's current policy wording and approval. This website is not an insurer and does not guarantee policy issuance, returns, claim settlement or any specific sum assured. LIC insurance products are not mutual fund SIPs. Please review official product documents before applying."
   }
 }
