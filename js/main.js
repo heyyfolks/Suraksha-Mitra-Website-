@@ -224,6 +224,7 @@ function render(c){
           <span class="line"></span>
           <div><strong>${c.about.signatureName}</strong><span>${c.about.signatureRole}</span></div>
         </div>
+        <p class="credential-note">LIC Agent Code (as provided): <strong>${c.site.agentCode}</strong> · Please verify current validity and appointment status with LIC.</p>
       </div>
     </div>`;
 
