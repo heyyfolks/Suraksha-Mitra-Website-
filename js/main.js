@@ -103,7 +103,8 @@ function render(c){
       </div>
       <div class="hero-visual reveal in">
         <div class="hero-photo-card advisor-portrait-panel">
-          ${c.hero.heroImage ? `<img src="${c.hero.heroImage}" alt="Manoj Kumar Srivastava, insurance advisor" loading="eager">` : `<div class="advisor-initials" aria-label="Advisor portrait to be added">MS</div><div class="portrait-caption"><strong>Manoj Kumar Srivastava</strong><span>Insurance Advisor · Mandawali, Delhi</span></div>`}
+          <img src="${c.hero.heroImage}" alt="Manoj Kumar Srivastava, insurance advisor" loading="eager">
+          <div class="portrait-caption"><strong>Manoj Kumar Srivastava</strong><span>Insurance Advisor · Mandawali, Delhi</span></div>
         </div>
         <div class="hero-float-top">${icon('badge','icon-16')} Personal Guidance</div>
         <div class="hero-float-card">
@@ -212,8 +213,8 @@ function render(c){
   document.getElementById('about').innerHTML = `
     <div class="container">
       <div class="about-photo advisor-about-panel reveal">
-        <div class="advisor-about-monogram">MS</div>
-        <div><strong>${c.about.signatureName}</strong><span>Insurance Advisor · Mandawali, Delhi</span></div>
+        <img src="${c.hero.heroImage}" alt="Manoj Kumar Srivastava, insurance advisor" loading="lazy">
+        <div class="advisor-about-caption"><strong>${c.about.signatureName}</strong><span>Insurance Advisor · Mandawali, Delhi</span></div>
       </div>
       <div class="reveal">
         <span class="eyebrow">About Us</span>
