@@ -40,9 +40,9 @@
     "badge3": "Clear Policy Explanations"
   },
   "urgency": {
-    "headline": "Not sure how much protection your family needs?",
-    "subtext": "Start with a no-pressure conversation about your needs, budget and existing cover. No policy is recommended until the details are understood.",
-    "buttonText": "Discuss My Insurance Needs"
+    "headline": "Exploring ₹1 crore life cover? Start with eligibility, not a sales pitch.",
+    "subtext": "Discuss the level of protection you are considering. Actual eligibility, premium and policy issuance depend on the insurer's financial and medical underwriting, product rules and disclosures.",
+    "buttonText": "Discuss ₹1 Crore Cover Options"
   },
   "categories": {
     "sectionTitle": "Choose the protection you want to explore",
@@ -51,7 +51,7 @@
       {
         "icon": "shield",
         "title": "Life & Term Insurance",
-        "desc": "Explore protection for your family, including sum assured, premium duration, exclusions and underwriting."
+        "desc": "Explore family protection, including ₹1 crore cover options where eligible. Sum assured, premium duration, exclusions and underwriting depend on the insurer."
       },
       {
         "icon": "medical",
