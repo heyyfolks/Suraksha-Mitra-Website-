@@ -19,7 +19,7 @@ let fileSha = null;    // GitHub file sha for content.json, needed to commit upd
 /* ---------------- Setup / connection ---------------- */
 
 function loadSetup(){
-  const saved = localStorage.getItem('sm-admin-config');
+  const saved = sessionStorage.getItem('sm-admin-config');
   if(saved){
     ghConfig = JSON.parse(saved);
     document.getElementById('setupScreen').style.display = 'none';
@@ -41,14 +41,14 @@ function saveSetup(){
     status.className = 'a-status err'; status.textContent = 'Please fill in all fields.'; return;
   }
   ghConfig = { owner, repo, branch, token };
-  localStorage.setItem('sm-admin-config', JSON.stringify(ghConfig));
+  sessionStorage.setItem('sm-admin-config', JSON.stringify(ghConfig));
   status.className = 'a-status ok'; status.textContent = 'Connected! Loading your website…';
   setTimeout(loadSetup, 400);
 }
 
 function disconnect(){
   if(!confirm('Disconnect the editor from your website? You can reconnect anytime with the same details.')) return;
-  localStorage.removeItem('sm-admin-config');
+  sessionStorage.removeItem('sm-admin-config');
   location.reload();
 }
 
