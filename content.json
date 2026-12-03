@@ -27,114 +27,104 @@
     ]
   },
   "hero": {
-    "eyebrow": "15 Years of Personal Insurance Guidance",
-    "headline": "Protection decisions deserve a human conversation.",
-    "subheadline": "Speak directly with Manoj Kumar Srivastava for clear, practical guidance on life, health and general insurance. Understand the cover, exclusions, premium and next steps before you decide.",
-    "trustLine": "LIC · TATA AIG · Star Health | Based in Mandawali, Delhi",
-    "primaryButtonText": "Call Now",
-    "whatsappButtonText": "WhatsApp Us",
-    "consultButtonText": "Book Free Consultation",
-    "heroImage": "",
+    "eyebrow": "Personal Insurance Guidance · Mandawali, Delhi",
+    "headline": "Financial protection starts with the right conversation.",
+    "subheadline": "Life, health and general insurance guidance from Manoj Kumar Srivastava. Understand the cover, premium, exclusions and claim conditions before you make a decision.",
+    "trustLine": "LIC · TATA AIG General Insurance · Star Health",
+    "primaryButtonText": "Call Your Advisor",
+    "whatsappButtonText": "Discuss on WhatsApp",
+    "consultButtonText": "Request a Call",
+    "heroImage": "assets/manoj-advisor.webp",
     "badge1": "15 Years' Experience",
-    "badge2": "Personal Guidance",
+    "badge2": "Direct Advisor Access",
     "badge3": "Clear Policy Explanations"
   },
   "urgency": {
-    "headline": "Choose cover with clarity, not pressure.",
-    "subtext": "Tell us about your family, health or business needs. We’ll help you understand suitable options, important exclusions and the questions to ask before applying.",
-    "buttonText": "Get Free Insurance Consultation"
+    "headline": "Not sure how much protection your family needs?",
+    "subtext": "Start with a no-pressure conversation about your needs, budget and existing cover. No policy is recommended until the details are understood.",
+    "buttonText": "Discuss My Insurance Needs"
   },
   "categories": {
-    "sectionTitle": "Insurance guidance for life's important needs",
-    "sectionSubtitle": "Explore the types of cover we can discuss. Availability and terms depend on the insurer and the specific product.",
+    "sectionTitle": "Choose the protection you want to explore",
+    "sectionSubtitle": "Start with the need that matters to you. Product eligibility, terms and availability depend on the insurer.",
     "items": [
       {
         "icon": "shield",
-        "title": "LIC Life Insurance Plans",
-        "desc": "Discuss eligible LIC life insurance and savings-linked products. Benefits and guarantees depend on the selected policy wording."
-      },
-      {
-        "icon": "heart",
         "title": "Life & Term Insurance",
-        "desc": "Understand life cover options, sum assured, premium commitments, exclusions and underwriting requirements."
+        "desc": "Explore protection for your family, including sum assured, premium duration, exclusions and underwriting."
       },
       {
         "icon": "medical",
         "title": "Health Insurance",
-        "desc": "Explore individual and family health cover, waiting periods, room limits, co-payments and exclusions."
+        "desc": "Understand individual and family health cover, waiting periods, co-payments, room limits and exclusions."
       },
       {
         "icon": "hospital",
-        "title": "Mediclaim",
-        "desc": "Discuss hospitalisation cover and policy conditions offered by the relevant health insurer."
+        "title": "Mediclaim & Senior Health",
+        "desc": "Discuss hospitalisation cover and age-related policy conditions with the relevant insurer."
       },
       {
         "icon": "car",
-        "title": "Motor & General Insurance",
-        "desc": "Guidance on motor and other general insurance needs, subject to insurer product availability."
-      },
-      {
-        "icon": "child",
-        "title": "Child & Family Planning",
-        "desc": "Review insurance options designed around education, family protection and long-term goals."
-      },
-      {
-        "icon": "pension",
-        "title": "Retirement & Pension Products",
-        "desc": "Understand available retirement-oriented insurance products, payouts, conditions and risks."
+        "title": "Motor Insurance",
+        "desc": "Review motor insurance requirements, policy type, add-ons, deductibles and renewal options."
       },
       {
         "icon": "accident",
         "title": "Personal Accident Cover",
-        "desc": "Explore accident-related protection and understand definitions, benefits and exclusions."
+        "desc": "Understand accident definitions, disability benefits, exclusions and policy limits."
+      },
+      {
+        "icon": "pension",
+        "title": "LIC Savings & Retirement Plans",
+        "desc": "Discuss eligible LIC insurance products and understand benefits, premium commitments and policy conditions."
       }
     ]
   },
   "benefits": {
-    "sectionTitle": "What you can expect from Suraksha Mitra",
-    "sectionSubtitle": "A personal, transparent process from first conversation to after-sales guidance.",
+    "sectionTitle": "A clearer way to make an insurance decision",
+    "sectionSubtitle": "Good advice is not pressure to buy. It is helping you understand what you are signing up for.",
     "items": [
       {
         "icon": "person",
-        "title": "Speak to your advisor",
-        "desc": "Direct discussion with Manoj Kumar Srivastava, not an anonymous call centre."
+        "title": "Speak to the advisor",
+        "desc": "Discuss your needs directly with Manoj Kumar Srivastava."
       },
       {
         "icon": "eye",
-        "title": "Understand before you buy",
-        "desc": "We explain key benefits, exclusions, waiting periods and premium commitments in plain language."
+        "title": "Understand the fine print",
+        "desc": "Ask about exclusions, waiting periods, limits, premium commitments and claim conditions."
       },
       {
         "icon": "doc",
-        "title": "Help with documentation",
-        "desc": "Guidance on application information and documents required by the insurer."
+        "title": "Know the documents",
+        "desc": "Get guidance on the information and documents the insurer may require."
       },
       {
         "icon": "badge",
-        "title": "15 years of experience",
-        "desc": "Insurance advisory experience stated by the advisor; insurer appointment and product eligibility should be verified."
+        "title": "15 years' experience",
+        "desc": "The advisor states 15 years of insurance experience."
       },
       {
         "icon": "heart",
-        "title": "After-sales guidance",
-        "desc": "Help understanding policy servicing steps and how to approach the insurer for claims."
+        "title": "Support after purchase",
+        "desc": "Understand servicing steps and where to contact the insurer for official decisions."
       },
       {
-        "icon": "gift",
-        "title": "Initial discussion",
-        "desc": "Ask questions and understand the process before deciding whether to proceed."
+        "icon": "check",
+        "title": "Decide without pressure",
+        "desc": "Take time to review official policy documents before applying."
       }
     ]
   },
   "stats": {
     "stat1Number": "15",
-    "stat1Label": "Years of Experience",
+    "stat1Label": "Years' Experience",
     "stat2Number": "3",
     "stat2Label": "Insurer Relationships Stated",
-    "stat3Number": "Delhi",
-    "stat3Label": "Mandawali Office",
-    "stat4Number": "1:1",
-    "stat4Label": "Personal Guidance"
+    "stat3Number": "1:1",
+    "stat3Label": "Personal Guidance",
+    "stat4Number": "Delhi",
+    "stat4Label": "Mandawali-based Advisor"
   },
   "testimonials": {
     "sectionTitle": "A relationship built on clarity",
@@ -142,54 +132,54 @@
     "items": []
   },
   "claimAssistance": {
-    "headline": "Support that continues after the policy discussion.",
-    "subtext": "Understand the insurer's process, required documents and where to raise a service or claim request. Claim decisions are made by the insurer under the policy terms.",
+    "headline": "Support doesn't stop at policy purchase.",
+    "subtext": "Get help understanding the insurer's service and claim process. The insurer remains responsible for policy servicing, claim assessment and final decisions.",
     "point1": "Guidance on documents and claim intimation steps",
     "point2": "Help understanding insurer communication and requirements",
     "point3": "Final claim decision remains with the insurer"
   },
   "about": {
-    "sectionTitle": "Meet your insurance advisor",
-    "text": "Manoj Kumar Srivastava has 15 years of experience in insurance advisory. Suraksha Mitra provides personal guidance for customers exploring LIC life insurance, TATA AIG general and health-related insurance options, and Star Health policies. The aim is simple: help customers understand what they are considering, including benefits, exclusions, premium commitments and the insurer's process, so they can make an informed decision.",
+    "sectionTitle": "Meet Manoj Kumar Srivastava",
+    "text": "Manoj Kumar Srivastava has stated 15 years of experience in insurance advisory. Based in Mandawali, Delhi, he helps individuals and families understand life, health and general insurance options associated with LIC, TATA AIG General Insurance and Star Health. His approach is straightforward: understand the customer's need, explain relevant policy terms and help them make an informed decision.",
     "signatureName": "Manoj Kumar Srivastava",
-    "signatureRole": "Insurance Advisor | 15 Years' Experience"
+    "signatureRole": "Insurance Advisor · 15 Years' Experience"
   },
   "faq": {
     "sectionTitle": "Frequently Asked Questions",
     "items": [
       {
-        "q": "Which insurers are associated with Suraksha Mitra?",
-        "a": "The advisor has stated associations with LIC, TATA AIG General Insurance and Star Health and Allied Insurance. Please confirm the current appointment, product availability and authorised selling status for the specific product before proceeding."
+        "q": "Which insurance companies are mentioned on this website?",
+        "a": "The advisor has stated agent/advisor relationships with LIC, TATA AIG General Insurance and Star Health and Allied Insurance. Current appointment and product authorisation should be confirmed for the specific policy."
       },
       {
-        "q": "Is the consultation a commitment to buy?",
-        "a": "No. You can ask questions and understand available options before deciding whether to apply."
+        "q": "Can I explore a ₹1 crore life cover?",
+        "a": "A ₹1 crore sum assured may be available to eligible applicants. The insurer decides eligibility based on age, income, health, financial underwriting and product rules. It is not guaranteed."
       },
       {
-        "q": "Can I get ₹1 crore life cover?",
-        "a": "A ₹1 crore sum assured may be available for eligible applicants, depending on age, income, health, insurer underwriting, product rules and documentation. It is not guaranteed."
+        "q": "Does LIC offer mutual fund SIPs?",
+        "a": "LIC insurance policies and mutual fund SIPs are different financial products. This website focuses on insurance. Mutual fund distribution requires separate registration and authorisation."
       },
       {
-        "q": "Do you provide mutual fund SIPs?",
-        "a": "This website currently focuses on insurance guidance. LIC insurance products are not the same as mutual fund SIPs. Mutual fund distribution requires the relevant registration and authorisation."
+        "q": "Will I receive a policy immediately?",
+        "a": "No fixed issuance time can be promised. The insurer reviews the application, documents, disclosures and underwriting before deciding whether to issue a policy."
       },
       {
-        "q": "Who decides whether a policy is issued or a claim is paid?",
-        "a": "The insurance company makes underwriting, policy issuance and claim decisions under its product rules and policy wording."
+        "q": "Who decides claims?",
+        "a": "The relevant insurance company assesses and decides claims under the policy wording and applicable rules. The advisor can help explain the process but cannot guarantee a claim outcome."
       },
       {
-        "q": "Where is the office?",
-        "a": "Suraksha Mitra is based in Mandawali, Delhi – 110092. Please call before visiting to confirm the exact meeting location."
+        "q": "Where is the advisor based?",
+        "a": "Mandawali, Delhi – 110092. Contact the advisor before visiting to confirm the exact meeting location."
       }
     ]
   },
   "callback": {
-    "sectionTitle": "Talk through your insurance needs",
-    "sectionSubtitle": "Share your name, phone number and the type of cover you want to discuss. Manoj will contact you directly.",
-    "namePlaceholder": "Your Name",
-    "phonePlaceholder": "Your Phone Number",
+    "sectionTitle": "Get guidance for your insurance needs",
+    "sectionSubtitle": "Tell us what kind of protection you are exploring. Your details will be placed into a WhatsApp message to the advisor so you can send the enquiry directly.",
+    "namePlaceholder": "Your full name",
+    "phonePlaceholder": "10-digit mobile number",
     "interestPlaceholder": "Which insurance are you interested in?",
-    "buttonText": "Request Callback"
+    "buttonText": "Continue to WhatsApp"
   },
   "footer": {
     "about": "Personal insurance guidance in Mandawali, Delhi, with 15 years of experience stated by the advisor. Product availability and terms are determined by each insurer.",
