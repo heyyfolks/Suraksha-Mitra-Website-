@@ -126,7 +126,7 @@ function render(c){
   document.getElementById('trustStrip').innerHTML = `
     <div class="container">
       <div class="trust-strip-item">${icon('shieldcheck')} LIC</div>
-      <div class="trust-strip-item">${icon('heart')} TATA AIG General Insurance</div>
+      <div class="trust-strip-item">${icon('heart')} TATA AIG Health &amp; General Insurance</div>
       <div class="trust-strip-item">${icon('medical')} Star Health</div>
       <div class="trust-strip-item">${icon('person')} 15 years' experience</div>
     </div>`;
