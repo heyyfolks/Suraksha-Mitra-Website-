@@ -57,7 +57,7 @@ function disconnect(){
 /* ---------------- GitHub API ---------------- */
 
 async function ghGetFile(){
-  const url = `https://api.github.com/repos/${ghConfig.owner}/${ghConfig.repo}/contents/content.json?ref=${ghConfig.branch}`;
+  const url = `https://api.github.com/repos/${ghConfig.owner}/${ghConfig.repo}/contents/docs/content.json?ref=${ghConfig.branch}`;
   const res = await fetch(url, { headers: { Authorization: `Bearer ${ghConfig.token}`, Accept: 'application/vnd.github+json' } });
   if(!res.ok) throw new Error(`Could not load content.json (${res.status}). Check your repository name and token.`);
   const data = await res.json();
@@ -67,7 +67,7 @@ async function ghGetFile(){
 }
 
 async function ghPutFile(newContentObj, message){
-  const url = `https://api.github.com/repos/${ghConfig.owner}/${ghConfig.repo}/contents/content.json`;
+  const url = `https://api.github.com/repos/${ghConfig.owner}/${ghConfig.repo}/contents/docs/content.json`;
   const jsonStr = JSON.stringify(newContentObj, null, 2);
   const b64 = btoa(unescape(encodeURIComponent(jsonStr)));
   const res = await fetch(url, {
