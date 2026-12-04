@@ -34,7 +34,7 @@
     "primaryButtonText": "Call Your Advisor",
     "whatsappButtonText": "Discuss on WhatsApp",
     "consultButtonText": "Request a Call",
-    "heroImage": "assets/manoj-advisor.webp?v=2",
+    "heroImage": "assets/manoj-suit.webp",
     "badge1": "15 Years' Experience",
     "badge2": "Direct Advisor Access",
     "badge3": "Clear Policy Explanations"
@@ -102,7 +102,7 @@
       {
         "icon": "badge",
         "title": "15 years' experience",
-        "desc": "The advisor states 15 years of insurance experience."
+        "desc": "LIC, health and general insurance guidance."
       },
       {
         "icon": "heart",
@@ -120,7 +120,7 @@
     "stat1Number": "15",
     "stat1Label": "Years' Experience",
     "stat2Number": "3",
-    "stat2Label": "Insurer Relationships Stated",
+    "stat2Label": "Insurance Companies",
     "stat3Number": "1:1",
     "stat3Label": "Personal Guidance",
     "stat4Number": "Delhi",
@@ -140,7 +140,7 @@
   },
   "about": {
     "sectionTitle": "Meet Manoj Kumar Srivastava",
-    "text": "Manoj Kumar Srivastava has stated 15 years of experience in insurance advisory. Based in Mandawali, Delhi, he helps individuals and families understand life, health and general insurance options associated with LIC, TATA AIG General Insurance and Star Health. His approach is straightforward: understand the customer's need, explain relevant policy terms and help them make an informed decision.",
+    "text": "Manoj Kumar Srivastava has 15 years of experience in insurance. Based in Mandawali, Delhi, he helps individuals and families understand life, health and general insurance options associated with LIC, TATA AIG General Insurance and Star Health. His approach is straightforward: understand the customer's need, explain relevant policy terms and help them make an informed decision.",
     "signatureName": "Manoj Kumar Srivastava",
     "signatureRole": "Insurance Advisor · 15 Years' Experience"
   },
@@ -149,7 +149,7 @@
     "items": [
       {
         "q": "Which insurance companies are mentioned on this website?",
-        "a": "The advisor has stated agent/advisor relationships with LIC, TATA AIG General Insurance and Star Health and Allied Insurance. Current appointment and product authorisation should be confirmed for the specific policy."
+        "a": "LIC, TATA AIG General Insurance and Star Health and Allied Insurance."
       },
       {
         "q": "Can I explore a ₹1 crore life cover?",
@@ -182,10 +182,10 @@
     "buttonText": "Continue to WhatsApp"
   },
   "footer": {
-    "about": "Personal insurance guidance in Mandawali, Delhi, with 15 years of experience stated by the advisor. Product availability and terms are determined by each insurer.",
+    "about": "Personal insurance guidance in Mandawali, Delhi, with 15 years of experience. Product availability and terms are determined by each insurer.",
     "copyrightText": "© 2026 Suraksha Mitra Insurance Services. All Rights Reserved."
   },
   "legal": {
-    "disclaimer": "Suraksha Mitra provides insurance-related information and assistance in relation to products offered by insurers. Insurance is the subject matter of solicitation. The advisor's appointment, authorisation and eligibility for each insurer and product must be confirmed before solicitation. All policy issuance, underwriting, premiums, benefits, exclusions and claim decisions are subject to the insurer's current policy wording and approval. This website is not an insurer and does not guarantee policy issuance, returns, claim settlement or any specific sum assured. LIC insurance products are not mutual fund SIPs. Please review official product documents before applying."
+    "disclaimer": "Suraksha Mitra provides insurance-related information and assistance in relation to products offered by insurers. Insurance is the subject matter of solicitation. All policy issuance, underwriting, premiums, benefits, exclusions and claim decisions are subject to the insurer's current policy wording and approval. This website is not an insurer and does not guarantee policy issuance, returns, claim settlement or any specific sum assured. LIC insurance products are not mutual fund SIPs. Please review official product documents before applying."
   }
 }

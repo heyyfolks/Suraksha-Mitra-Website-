@@ -224,7 +224,7 @@ function render(c){
           <span class="line"></span>
           <div><strong>${c.about.signatureName}</strong><span>${c.about.signatureRole}</span></div>
         </div>
-        <p class="credential-note">LIC Agent Code (as provided): <strong>${c.site.agentCode}</strong> · Please verify current validity and appointment status with LIC.</p>
+        <p class="credential-note">LIC Agency Code: <strong>${c.site.agentCode}</strong></p>
       </div>
     </div>`;
 
@@ -339,7 +339,7 @@ function render(c){
         <h2>Speak with an Insurance Advisor</h2>
       </div>
     </div>
-    <div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:40px;">
+    <div class="container">
       <div class="contact-card reveal">
         <div class="contact-row"><div class="ic">${icon('phone')}</div><div><strong>Call Us</strong><span>+91 ${c.site.phone}</span></div></div>
         <div class="contact-row"><div class="ic">${icon('whatsapp')}</div><div><strong>WhatsApp</strong><span>+91 ${c.site.phone}</span></div></div>
@@ -397,6 +397,16 @@ function render(c){
   document.getElementById('floatWa').href = waHref;
   document.getElementById('stickyCallLink').href = telHref;
   document.getElementById('stickyWaLink').href = waHref;
+
+  const calc = ()=>{
+    const v = id => Math.max(0, Number(document.getElementById(id).value) || 0);
+    const need = Math.max(0, v('cExp')*v('cYrs') + v('cLoan') - v('cSave'));
+    const txt = '₹' + need.toLocaleString('en-IN');
+    document.getElementById('cOut').textContent = 'Estimated cover: ' + txt;
+    document.getElementById('cWa').href = waLink(c.site.whatsapp, `Hello, the website calculator estimates about ${txt} of life cover for me. Please guide me.`);
+  };
+  ['cExp','cYrs','cLoan','cSave'].forEach(id=> document.getElementById(id).oninput = calc);
+  calc();
 
   observeReveals();
 }
