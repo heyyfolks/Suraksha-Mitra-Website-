@@ -602,3 +602,74 @@ html,body{overflow-x:clip}
 .xbar{height:16px;border-radius:9px;background:#b83a3a;overflow:hidden;margin:14px 0}.xbar i{display:block;height:100%;background:#29a870}
 #xray .section-head p{color:#d3deef}.xnote{font-size:.85rem;margin:0 0 16px;color:#d3deef}
 .cmp{width:100%;border-collapse:collapse}.cmp th,.cmp td{padding:12px 6px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top;font-size:.95rem}
+
+
+/* SURAKSHA MITRA — premium conversion refresh */
+:root{--gold:#dfb65f;--navy-950:#07172f;--navy-900:#0c2343}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font-size:16px;line-height:1.68}
+.nav{box-shadow:0 8px 28px rgba(4,17,37,.12)}
+.nav-links a{font-weight:650;transition:color .2s ease}
+.nav-links a:hover{color:#e6bd6a}
+.brand-mark{box-shadow:0 0 0 5px rgba(226,178,70,.13)}
+.hero{min-height:620px;display:flex;align-items:center}
+.hero .container{align-items:center}
+.hero h1{max-width:720px;letter-spacing:-.035em;text-wrap:balance}
+.hero .sub{max-width:610px;font-size:1.08rem;line-height:1.8}
+.hero-ctas .btn{min-height:52px}
+.hero-badges{gap:10px}
+.hero-badge{border-radius:999px;padding:9px 13px;font-size:.8rem}
+.hero-photo-card.advisor-portrait-panel{border-radius:180px 180px 24px 24px!important;max-width:410px;margin-inline:auto}
+.portrait-caption{border-radius:0 0 20px 20px}
+.trust-strip{background:#fff!important;border-block:1px solid #e8e0d1}
+.trust-strip .container{max-width:1100px}
+.trust-strip-item{font-weight:750;letter-spacing:.01em}
+.trust-strip-item svg{color:#b88a3d}
+.suraksha-gallery{padding:88px 0 76px;background:radial-gradient(ellipse at 50% 0,#1b3b66 0,#0b1d38 58%,#07162d 100%);color:#fff;overflow:hidden;position:relative}
+.suraksha-gallery:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 90%);pointer-events:none}
+.gallery-heading{max-width:700px;margin:0 auto 38px;text-align:center;position:relative}
+.gallery-heading h2{font-family:Fraunces,Georgia,serif;color:#fff;font-size:clamp(2rem,4vw,3.25rem);line-height:1.12;margin:12px 0}
+.gallery-heading p{color:#c6d2e4;font-size:1.02rem}
+.gallery-rail{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;perspective:1100px;position:relative}
+.gallery-tile{min-height:340px;display:flex;flex-direction:column;align-items:flex-start;padding:27px;border-radius:22px;border:1px solid rgba(255,255,255,.16);color:#fff;position:relative;overflow:hidden;isolation:isolate;transform:translateY(0) rotateX(0);transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s;background:#102b50}
+.gallery-tile:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.9;transition:transform .6s;transform:scale(1);background:radial-gradient(circle at 90% 12%,rgba(235,190,104,.3),transparent 45%),linear-gradient(145deg,#183a64,#0b1d38)}
+.tile-health:before{background:radial-gradient(circle at 90% 12%,rgba(89,192,174,.27),transparent 45%),linear-gradient(145deg,#124653,#0b1d38)}
+.tile-local:before{background:radial-gradient(circle at 90% 12%,rgba(163,145,219,.27),transparent 45%),linear-gradient(145deg,#34345f,#0b1d38)}
+.gallery-tile:hover{transform:translateY(-9px) rotateX(2deg);border-color:rgba(235,190,104,.65);box-shadow:0 26px 55px rgba(0,0,0,.28)}
+.gallery-tile:hover:before{transform:scale(1.08)}
+.tile-index{font-size:.7rem;font-weight:800;letter-spacing:2px;color:#edca83}
+.tile-symbol{font-size:3.3rem;line-height:1;margin:34px 0 18px;color:#f0cb82;text-shadow:0 8px 24px rgba(0,0,0,.2)}
+.gallery-tile h3{font-family:Fraunces,Georgia,serif;font-size:1.55rem;line-height:1.2;color:#fff;margin:0 0 12px}
+.gallery-tile p{color:#c8d4e5;font-size:.93rem;line-height:1.65;margin-bottom:22px}
+.tile-link{margin-top:auto;color:#f3d58e;font-size:.88rem;font-weight:800}
+.gallery-foot{display:flex;align-items:center;gap:15px;margin-top:30px;color:#aebed3;font-size:.65rem;font-weight:800;letter-spacing:2px}
+.gallery-line{height:1px;background:rgba(255,255,255,.22);flex:1;overflow:hidden}
+.gallery-line i{display:block;width:34%;height:2px;background:#e3b85f;animation:galleryScan 3s ease-in-out infinite alternate}
+@keyframes galleryScan{from{transform:translateX(0)}to{transform:translateX(190%)}}
+.urgency{background:linear-gradient(115deg,#f6eedc,#fffaf0)!important;border-block:1px solid #eadbbd}
+.urgency h2{font-family:Fraunces,Georgia,serif;max-width:780px;margin-inline:auto;color:#132c4e}
+.urgency p{max-width:760px;line-height:1.75}
+.cat-card,.benefit-item,.form-card,.contact-card{border-radius:20px!important}
+.cat-card{border:1px solid #e7e0d4;box-shadow:0 8px 26px rgba(13,34,61,.055)}
+.cat-card:hover{border-color:#d9b66f}
+.cat-icon,.benefit-ic{background:linear-gradient(145deg,#f8edcf,#fff9e9)!important;color:#87601e!important}
+.calc .form-card,.calc .xgrid div{box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.calc-out{background:#f7efdF;border:1px solid #ead8ad;border-radius:14px;padding:15px;color:#112b4d}
+.cmp{border-radius:16px;overflow:hidden}
+.cmp thead{background:#112b4d;color:#fff}
+.cmp th,.cmp td{padding:15px 13px}
+.cmp tbody tr:nth-child(even){background:rgba(226,178,70,.07)}
+.faq-item{border-radius:13px;margin-bottom:9px;background:#fff;border:1px solid #e9e2d7;overflow:hidden}
+.faq-q{padding:18px 20px;font-weight:750}
+.faq-a{padding:0 20px}
+.faq-item.open{border-color:#d7b36b;box-shadow:0 8px 22px rgba(17,43,77,.06)}
+.form-card{border:1px solid #e7dfd2;box-shadow:0 18px 55px rgba(13,34,61,.1)}
+.form-card input,.form-card select{border-radius:12px!important;border:1px solid #d7dce4!important}
+.form-card input:focus,.form-card select:focus{outline:3px solid rgba(217,173,99,.28);border-color:#b78b43!important}
+.btn{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(8,24,46,.16)}
+.btn-whatsapp{background:#16865b!important}
+.sticky-call{box-shadow:0 -8px 26px rgba(6,20,40,.14)}
+.footer-bottom{gap:16px;line-height:1.7}
+@media(max-width:760px){.suraksha-gallery{padding:60px 0}.gallery-rail{grid-template-columns:1fr;gap:13px}.gallery-tile{min-height:265px;padding:23px}.tile-symbol{margin:22px 0 12px}.gallery-foot{font-size:.55rem;letter-spacing:1px}.hero{min-height:0}.hero-photo-card.advisor-portrait-panel{max-width:340px}}
+@media(prefers-reduced-motion:reduce){.gallery-tile,.gallery-line i{animation:none!important;transition:none!important}.gallery-tile:hover{transform:none}}
