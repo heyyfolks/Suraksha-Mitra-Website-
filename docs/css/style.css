@@ -673,3 +673,10 @@ body{font-size:16px;line-height:1.68}
 .footer-bottom{gap:16px;line-height:1.7}
 @media(max-width:760px){.suraksha-gallery{padding:60px 0}.gallery-rail{grid-template-columns:1fr;gap:13px}.gallery-tile{min-height:265px;padding:23px}.tile-symbol{margin:22px 0 12px}.gallery-foot{font-size:.55rem;letter-spacing:1px}.hero{min-height:0}.hero-photo-card.advisor-portrait-panel{max-width:340px}}
 @media(prefers-reduced-motion:reduce){.gallery-tile,.gallery-line i{animation:none!important;transition:none!important}.gallery-tile:hover{transform:none}}
+
+/* Scroll reveal for the three-stop walkthrough */
+.gallery-tile{opacity:.55;transform:translateY(24px) rotateX(5deg)}
+.gallery-tile.gallery-seen{opacity:1;transform:translateY(0) rotateX(0)}
+.gallery-tile.gallery-seen:hover{transform:translateY(-9px) rotateX(2deg)}
+@media(max-width:760px){.gallery-tile{opacity:.72;transform:translateY(12px)}.gallery-tile.gallery-seen{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.gallery-tile{opacity:1;transform:none}}
