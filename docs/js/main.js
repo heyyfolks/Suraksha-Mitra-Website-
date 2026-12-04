@@ -224,7 +224,7 @@ function render(c){
           <span class="line"></span>
           <div><strong>${c.about.signatureName}</strong><span>${c.about.signatureRole}</span></div>
         </div>
-        <p class="credential-note">LIC Agency Code: <strong>${c.site.agentCode}</strong></p>
+        <p class="credential-note">LIC Agent Code: <strong>${c.site.agentCode}</strong></p>
       </div>
     </div>`;
 
@@ -328,7 +328,7 @@ function render(c){
     const cover = document.getElementById('cbCover').value;
     const contactTime = document.getElementById('cbTime').value;
     const msg = `NEW WEBSITE ENQUIRY — SURAKSHA MITRA\nName: ${name}\nPhone: ${phone}\nInsurance need: ${interest}\nCover range: ${cover}\nPreferred contact time: ${contactTime}\nSource: Website\nPlease contact me to discuss options. I understand that policy eligibility and terms are decided by the insurer.`;
-    window.open(waLink(c.site.whatsapp, msg), '_blank');
+    if(!/^[6-9]\\d{9}$/.test(phone.replace(/\\D/g,''))){ alert('Please enter a valid 10-digit Indian mobile number.'); return; }\n    window.open(waLink(c.site.whatsapp, msg), '_blank', 'noopener,noreferrer');
   });
 
   // contact
@@ -421,7 +421,7 @@ function render(c){
   document.getElementById('room').oninput = xray;
   xray();
 
-  observeReveals();
+  observeReveals();\n  initGalleryMotion();
 }
 
 function observeReveals(){
@@ -463,3 +463,13 @@ document.addEventListener('DOMContentLoaded', ()=>{
   initMobileNav();
   loadContent();
 });
+
+
+function initGalleryMotion(){
+  const tiles=[...document.querySelectorAll('.gallery-tile')];
+  if(!tiles.length||!('IntersectionObserver' in window))return;
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('gallery-seen');observer.unobserve(entry.target)}});
+  },{threshold:.18});
+  tiles.forEach(tile=>observer.observe(tile));
+}
