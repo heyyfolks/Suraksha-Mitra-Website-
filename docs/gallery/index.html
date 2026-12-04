@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="hi-Latn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Suraksha Gallery | Suraksha Mitra, Mandawali</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--n:#071a35;--g:#e2b246;--w:#fff;--s:#c7d4ea}
+[hidden]{display:none!important}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--n);color:var(--w);padding-bottom:84px;overflow-x:clip}
+header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:rgba(7,26,53,.95);border-bottom:1px solid #ffffff1f}
+button,.btn{font:700 16px system-ui,sans-serif;min-height:48px;padding:10px 18px;border-radius:12px;border:0;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;background:var(--g);color:var(--n)}
+.wa{background:#128a5c;color:#fff}.ghost{background:transparent;color:#fff;border:1px solid #ffffff66}
+section{overflow:hidden;min-height:92vh;display:flex;align-items:center;justify-content:center;padding:36px 14px;perspective:1100px;position:relative;scroll-margin-top:68px;background:radial-gradient(70% 45% at 50% 12%,#1d437a,transparent),linear-gradient(#0b2244,var(--n))}
+section:after{content:"";position:absolute;left:-50%;right:-50%;bottom:0;height:130px;background:repeating-linear-gradient(90deg,#e2b24626 0 1px,transparent 1px 70px);transform:perspective(220px) rotateX(55deg);transform-origin:bottom;pointer-events:none}
+.frame{position:relative;z-index:1;width:100%;max-width:640px;border:6px solid var(--g);border-radius:18px;background:#0d2549;padding:22px;box-shadow:0 30px 70px #0009;transition:transform .8s ease,opacity .8s}
+.js .frame{opacity:.15;transform:translateZ(-380px) rotateX(9deg)}.js .in .frame{opacity:1;transform:none}
+h1{font-size:1.9rem;line-height:1.2;margin:10px 0}h2{font-size:1.5rem;line-height:1.25;margin-bottom:10px}p{color:var(--s)}
+.tag{color:var(--g);font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+.photo{display:block;width:min(100%,300px);aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;margin:0 auto 12px;border-radius:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.row>*{flex:1 1 180px}
+label{display:block;font-weight:600;margin-top:12px}input,select{width:100%;min-height:48px;font-size:16px;border-radius:10px;border:0;padding:8px 12px;margin-top:4px;color:#071a35;background:#fff}
+input[type=range]{padding:0;background:transparent;accent-color:var(--g)}
+.out{background:#fff;color:var(--n);border-radius:12px;padding:14px;margin-top:14px;text-align:center}.out b{display:block;font-size:1.8rem}
+.note{font-size:.84rem;margin-top:10px}
+.xray{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.xray div{background:#ffffff14;border-radius:12px;padding:12px;text-align:center}.xray b{display:block;font-size:1.3rem;color:var(--g)}
+.bar{height:16px;border-radius:9px;background:#b83a3a;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;background:#29a870;transition:width .2s}
+table{width:100%;border-collapse:collapse;margin-top:8px;font-size:1rem}td,th{border-bottom:1px solid #ffffff26;padding:8px 4px;text-align:left;vertical-align:top}th{color:var(--g)}
+ol{margin:14px 0 0 22px}li{margin-bottom:6px}
+.plain{min-height:0;display:block;max-width:668px;margin:0 auto;background:none;padding:40px 14px}.plain:after{display:none}
+details{background:#ffffff12;border-radius:12px;padding:12px 14px;margin-top:10px}summary{font-weight:700;cursor:pointer;min-height:32px}
+footer{text-align:center;padding:30px 16px;color:var(--s);font-size:.9rem;border-top:1px solid #ffffff1f}
+.dock{position:fixed;z-index:30;left:0;right:0;bottom:0;display:flex;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:#04101f}.dock .btn{flex:1}
+@media(prefers-reduced-motion:reduce){.js .frame{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style></head><body>
+<header><strong>🛡️ Suraksha Mitra</strong><button class="ghost" id="lang">English</button></header>
+<main>
+<section id="f0"><div class="frame">
+ <img class="photo" src="../assets/manoj-suit.webp" alt="Manoj Kumar Srivastava">
+ <div class="tag" data-t="t0"></div><h1 data-t="h0"></h1><p data-t="p0"></p>
+ <audio id="voice" preload="none"></audio><button class="ghost" id="play" hidden data-t="voice"></button>
+ <div class="row"><a class="btn" href="#f1" data-t="next"></a></div>
+</div></section>
+<section id="f1"><div class="frame">
+ <div class="tag" data-t="t1"></div><h2 data-t="h1"></h2>
+ <label for="age" data-t="age"></label><input id="age" type="number" inputmode="numeric" min="18" max="65" value="32">
+ <label for="inc" data-t="inc"></label><input id="inc" type="number" inputmode="numeric" min="0" value="600000">
+ <label for="loan" data-t="loan"></label><input id="loan" type="number" inputmode="numeric" min="0" value="1000000">
+ <label for="have" data-t="have"></label><input id="have" type="number" inputmode="numeric" min="0" value="0">
+ <div class="out" aria-live="polite"><span data-t="rec"></span><b id="cover"></b></div>
+ <p class="note" id="infl"></p><p class="note" data-t="d1"></p>
+ <div class="row"><a class="btn wa" id="wa1" target="_blank" rel="noopener" data-t="ask"></a><a class="btn ghost" href="#f2" data-t="next"></a></div>
+</div></section>
+<section id="f2"><div class="frame">
+ <div class="tag" data-t="t2"></div><h2 data-t="h2"></h2><p data-t="p2"></p>
+ <label for="room"><span data-t="room"></span> <b id="roomv"></b></label><input id="room" type="range" min="5000" max="15000" step="500" value="10000">
+ <div class="xray"><div><span data-t="pay"></span><b id="paid"></b></div><div><span data-t="you"></span><b id="own"></b></div></div>
+ <div class="bar"><i id="bar"></i></div><p class="note" data-t="d2"></p>
+ <div class="row"><a class="btn wa" id="wa2" target="_blank" rel="noopener" data-t="ask"></a><a class="btn ghost" href="#f3" data-t="next"></a></div>
+</div></section>
+<section id="f3"><div class="frame">
+ <div class="tag" data-t="t3"></div><h2 data-t="h3"></h2>
+ <table><thead><tr><th></th><th data-t="online"></th><th>Suraksha Mitra</th></tr></thead><tbody id="cmp"></tbody></table>
+ <ol id="steps"></ol><p class="note">📍 Mandawali, East Delhi – 110092</p>
+ <div class="row"><a class="btn" id="greview" target="_blank" rel="noopener" hidden>Google Reviews</a><a class="btn ghost" href="#form" data-t="next"></a></div>
+</div></section>
+<section class="plain" id="form"><h2 data-t="fh"></h2>
+ <form id="f"><label for="nm" data-t="nm"></label><input id="nm" autocomplete="name" required>
+ <label for="mob" data-t="mob"></label><input id="mob" type="tel" inputmode="numeric" autocomplete="tel-national" pattern="[6-9][0-9]{9}" maxlength="10" required>
+ <label for="need" data-t="need"></label><select id="need"><option>Term / Life</option><option>Health</option><option>Motor</option><option>LIC Plan</option></select>
+ <div class="row"><button class="wa" data-t="send"></button></div><p class="note" data-t="privacy"></p></form>
+</section>
+<section class="plain"><h2 data-t="faqh"></h2><div id="faq"></div></section>
+</main>
+<footer><strong>Manoj Kumar Srivastava</strong>, Insurance Advisor<br>LIC Agency Code: 0296912F · LIC · Tata AIG · Star Health<br>Insurance is the subject matter of solicitation.<br><a style="color:var(--g)" href="../">Main website</a></footer>
+<nav class="dock"><a class="btn" href="tel:+917042664104">📞 Call Now</a><a class="btn wa" id="wa0" target="_blank" rel="noopener">WhatsApp Salah</a></nav>
+<script>
+const VOICE='', REVIEWS=''; /* add voice file path and Google Business Profile link here */
+const T={hi:{t0:"15 saal ka experience · Mandawali",h0:"Suraksha Gallery mein aapka swagat hai",p0:"Manoj Kumar Srivastava. Aapka number sirf aapki enquiry ke liye istemal hoga.",voice:"▶ Awaaz mein parichay sunein",next:"Aage Badhein ↓",
+t1:"Frame 1 · Parivar ki chhat",h1:"₹1 crore term plan: aapke liye kam, zyada ya sahi?",age:"Umar",inc:"Saalana income (₹)",loan:"Baaki loan (₹)",have:"Maujooda life cover (₹)",rec:"Andazan cover",d1:"Sirf udaharan. Umar ke hisaab se income ka 7 se 20 guna + loan − maujooda cover. Eligibility aur premium insurer tay karta hai.",ask:"WhatsApp par poochein",
+t2:"Frame 2 · Hospital bill shield",h2:"Room Rent X-Ray",p2:"Udaharan: policy ki room limit ₹5,000 per din, aur room se jude kharch ₹2,00,000. Mehenga room lene par yeh kharch bhi anupaat mein kat sakta hai.",room:"Aapne room liya, per din:",pay:"In kharchon mein insurer",you:"Aapki jeb se",d2:"Sirf samjhane ke liye. Room ka farak alag se aapko dena hota hai. Har policy ke niyam alag hain; policy wording padhein.",
+t3:"Frame 3 · Local support",h3:"Online portal ya apna advisor?",online:"Online portal",fh:"Free salah ke liye",nm:"Naam",mob:"Mobile number",need:"Kya chahiye",send:"WhatsApp par bhejein",privacy:"WhatsApp khulne par Send dabayein. Tabhi message pahunchega.",faqh:"Aapke sawaal",infl:"6% mehngai maanein to aaj ka ₹1 lakh kharch 15 saal baad lagbhag ₹2.4 lakh ho sakta hai.",
+cmp:[["Kharidna","Khud, kabhi bhi","Saath baithkar samajhkar"],["Samjhana","Website, chat, call center","Advisor se seedhi baat"],["Claim","Portal ya company support","Documents aur follow-up mein madad"],["Faisla","Insurer","Insurer"]],steps:["Baat: parivar aur bajat bataiye","Samjhiye: cover, premium, exclusions","Apply: documents dijiye, faisla insurer ka"],
+faq:[["Claim reject ho gaya to?","Form mein bimari aur aadatein sach likhein, premium time par bharein, exclusions padhein. Claim ka faisla insurer karta hai; shikayat ke liye insurer aur phir IRDAI ka raasta hai."],["Online lena behtar nahi?","Online bhi theek vikalp hai. Advisor tab kaam aata hai jab aapko samjhane aur paperwork mein saath chahiye. Premium aur features dono jagah compare karein."],["Term plan mein paisa wapas milta hai?","Saade term plan mein aam taur par maturity par kuch nahi milta. Premium wapsi wale plan bhi hote hain, par unka premium zyada hota hai."],["Spam call to nahi aayenge?","Aapka number sirf aapki enquiry ke liye. Mana karne par contact band."],["LIC ya private company?","Dono IRDAI ke niyamon mein aate hain. Faisla cover, premium, exclusions aur service dekhkar karein."]]},
+en:{t0:"15 years of experience · Mandawali",h0:"Welcome to the Suraksha Gallery",p0:"Manoj Kumar Srivastava. Your number is used only for your enquiry.",voice:"▶ Hear the introduction",next:"Move ahead ↓",
+t1:"Frame 1 · Your family's roof",h1:"A ₹1 crore term plan: too little, too much or right?",age:"Age",inc:"Yearly income (₹)",loan:"Outstanding loans (₹)",have:"Existing life cover (₹)",rec:"Estimated cover",d1:"Illustration only: 7 to 20 times income by age + loans − existing cover. The insurer decides eligibility and premium.",ask:"Ask on WhatsApp",
+t2:"Frame 2 · Hospital bill shield",h2:"Room Rent X-Ray",p2:"Example: the policy room limit is ₹5,000 a day and room-linked expenses are ₹2,00,000. A costlier room can reduce these in proportion too.",room:"Room you take, per day:",pay:"Insurer pays of these",you:"You pay",d2:"Illustration only. You also pay the room rent difference. Rules vary by policy; read the wording.",
+t3:"Frame 3 · Local support",h3:"Online portal or your own advisor?",online:"Online portal",fh:"Get free guidance",nm:"Name",mob:"Mobile number",need:"What do you need",send:"Send on WhatsApp",privacy:"Press Send when WhatsApp opens, or the message will not reach us.",faqh:"Your questions",infl:"At an assumed 6% inflation, ₹1 lakh of spending today may be about ₹2.4 lakh in 15 years.",
+cmp:[["Buying","On your own, any time","Sit and understand together"],["Explaining","Website, chat, call centre","Talk to the advisor"],["Claims","Portal or company support","Help with documents and follow-up"],["Decision","Insurer","Insurer"]],steps:["Talk: share family and budget","Understand: cover, premium, exclusions","Apply: give documents; the insurer decides"],
+faq:[["What if my claim is rejected?","Disclose illnesses and habits truthfully, pay on time and read exclusions. The insurer decides claims; complaints go to the insurer and then IRDAI."],["Is buying online better?","Online is a fair option. An advisor helps when you want explanation and paperwork support. Compare premium and features in both."],["Do I get money back from a term plan?","A pure term plan usually pays nothing at maturity. Return-of-premium plans exist but cost more."],["Will I get spam calls?","Your number is used only for your enquiry. Say no and contact stops."],["LIC or a private company?","Both are regulated by IRDAI. Compare cover, premium, exclusions and service."]]}};
+const $=i=>document.getElementById(i),inr=n=>'₹'+Math.round(n).toLocaleString('en-IN'),wa=m=>'https://wa.me/917042664104?text='+encodeURIComponent(m);
+let L='hi';
+function calc(){
+ const v=i=>Math.max(0,+$(i).value||0),a=v('age'),m=a<35?20:a<45?15:a<55?10:7,c=Math.max(0,v('inc')*m+v('loan')-v('have'));
+ $('cover').textContent=inr(c);
+ $('wa1').href=wa(`Namaste, calculator: umar ${a}, andazan life cover ${inr(c)}. Mujhe term plan ki jaankari chahiye.`);
+ const r=+$('room').value,share=Math.min(1,5000/r),p=200000*share;
+ $('roomv').textContent=inr(r);$('paid').textContent=inr(p);$('own').textContent=inr(200000-p);$('bar').style.width=share*100+'%';
+ $('wa2').href=wa(`Namaste, mujhe health insurance aur room rent limit samajhni hai. Room: ${inr(r)} per din.`);
+}
+function paint(){
+ const t=T[L];document.documentElement.lang=L==='hi'?'hi-Latn':'en';
+ document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);
+ $('infl').textContent=t.infl;
+ $('cmp').innerHTML=t.cmp.map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+ $('steps').innerHTML=t.steps.map(s=>`<li>${s}</li>`).join('');
+ $('faq').innerHTML=t.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+ $('lang').textContent=L==='hi'?'English':'Hinglish';
+}
+$('lang').onclick=()=>{L=L==='hi'?'en':'hi';paint()};
+['age','inc','loan','have','room'].forEach(i=>$(i).oninput=calc);
+$('f').onsubmit=e=>{e.preventDefault();window.open(wa(`Namaste, website enquiry.\nNaam: ${$('nm').value}\nMobile: ${$('mob').value}\nZarurat: ${$('need').value}`),'_blank')};
+$('wa0').href=wa('Namaste Manoj ji, mujhe insurance par free salah chahiye.');
+if(VOICE){$('voice').src=VOICE;$('play').hidden=false;$('play').onclick=()=>$('voice').paused?$('voice').play():$('voice').pause()}
+if(REVIEWS){$('greview').href=REVIEWS;$('greview').hidden=false}
+paint();calc();
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{rootMargin:'0px 0px -12% 0px'});document.querySelectorAll('section:not(.plain)').forEach(s=>o.observe(s))}
+</script></body></html>
