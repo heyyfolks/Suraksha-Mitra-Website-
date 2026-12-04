@@ -576,3 +576,23 @@ footer,.footer{background:#071a35}
 .portrait-caption,.advisor-about-caption{position:absolute!important;left:0!important;right:0!important;bottom:0!important;margin:0!important;padding:56px 20px 18px!important;background:linear-gradient(transparent,rgba(7,26,53,.94))!important;color:#fff!important;z-index:2}
 .portrait-caption span,.advisor-about-caption span{display:block;color:#fff!important}
 html,body{overflow-x:clip}
+
+/* premium dark hero, video, graphics */
+.hero{background:radial-gradient(900px 500px at 85% 0,rgba(226,178,70,.28),transparent 65%),linear-gradient(135deg,#061530,#0d274c 60%,#16365f)!important}
+.hero h1{color:#fff!important}.hero p.sub,.hero-trustline,.hero-trustline span{color:#d3deef!important}
+.hero .eyebrow{background:rgba(226,178,70,.15)!important;color:#f3d487!important;border-color:rgba(226,178,70,.5)!important}
+.hero-badge{background:rgba(255,255,255,.08)!important;color:#fff!important;border-color:rgba(255,255,255,.2)!important}
+.hero .btn-outline{color:#fff!important;border-color:rgba(255,255,255,.4)!important;background:transparent!important}
+.hero-photo-card.advisor-portrait-panel{border:3px solid #e2b246!important;box-shadow:0 30px 70px rgba(0,0,0,.5),18px 18px 0 rgba(226,178,70,.2)!important}
+.vid,.shield{background:#071a35;color:#fff;padding:80px 0}
+.vid h2,.shield h2{color:#fff!important}
+.vid video{display:block;width:100%;max-width:900px;aspect-ratio:16/9;margin:0 auto;border-radius:20px;border:2px solid rgba(226,178,70,.6);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.shield{background:linear-gradient(135deg,#0d274c,#071a35)}
+.shield-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.shield svg{width:100%;max-width:460px}
+.shield-list{list-style:none;padding:0;margin:22px 0 28px}.shield-list li{background:rgba(255,255,255,.07);border-left:4px solid #e2b246;border-radius:10px;padding:14px 18px;margin-bottom:12px}
+.shield-list b{color:#f3d487;display:inline-block;min-width:68px}
+.umb{animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-9px)}}
+.cat-card{transition:transform .25s,box-shadow .25s}.cat-card:hover{transform:translateY(-8px);box-shadow:0 22px 45px rgba(7,26,53,.16)}
+@media(max-width:760px){.shield-grid{grid-template-columns:1fr}.vid,.shield{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){.umb{animation:none}}
