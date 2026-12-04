@@ -675,8 +675,8 @@ body{font-size:16px;line-height:1.68}
 @media(prefers-reduced-motion:reduce){.gallery-tile,.gallery-line i{animation:none!important;transition:none!important}.gallery-tile:hover{transform:none}}
 
 /* Scroll reveal for the three-stop walkthrough */
-.gallery-tile{opacity:.55;transform:translateY(24px) rotateX(5deg)}
+.gallery-tile{opacity:1;transform:none}
 .gallery-tile.gallery-seen{opacity:1;transform:translateY(0) rotateX(0)}
 .gallery-tile.gallery-seen:hover{transform:translateY(-9px) rotateX(2deg)}
-@media(max-width:760px){.gallery-tile{opacity:.72;transform:translateY(12px)}.gallery-tile.gallery-seen{opacity:1;transform:none}}
+@media(max-width:760px){.gallery-tile{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.gallery-tile{opacity:1;transform:none}}
