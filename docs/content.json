@@ -1,7 +1,7 @@
 {
   "site": {
     "businessName": "Suraksha Mitra Insurance Services",
-    "tagline": "Personal insurance guidance, explained clearly.",
+    "tagline": "Insurance guidance that puts your family first.",
     "ownerName": "Manoj Kumar Srivastava",
     "phone": "7042664104",
     "whatsapp": "917042664104",
@@ -11,7 +11,7 @@
     "businessHours": "Mon - Sat: 9:00 AM - 8:00 PM | Sunday: 10:00 AM - 2:00 PM",
     "logoText": "Suraksha Mitra",
     "favicon": "🛡️",
-    "metaDescription": "Personal insurance guidance in Mandawali, Delhi. 15 years of experience with LIC, TATA AIG and Star Health. Speak with Manoj Kumar Srivastava.",
+    "metaDescription": "Understand life, health and general insurance with Manoj Kumar Srivastava, an insurance advisor with 15 years of experience in Mandawali, East Delhi. Explore LIC, Tata AIG and Star Health options.",
     "socialLinks": {
       "facebook": "",
       "instagram": "",
@@ -27,92 +27,92 @@
     ]
   },
   "hero": {
-    "eyebrow": "Personal Insurance Guidance · Mandawali, Delhi",
-    "headline": "Financial protection starts with the right conversation.",
-    "subheadline": "Life, health and general insurance guidance from Manoj Kumar Srivastava. Understand the cover, premium, exclusions and claim conditions before you make a decision.",
-    "trustLine": "LIC · TATA AIG General Insurance · Star Health",
-    "primaryButtonText": "Call Your Advisor",
-    "whatsappButtonText": "Discuss on WhatsApp",
-    "consultButtonText": "Request a Call",
+    "eyebrow": "MANDWALI, EAST DELHI · PERSONAL INSURANCE GUIDANCE",
+    "headline": "Aapke parivaar ki suraksha. Faisla poori samajh ke saath.",
+    "subheadline": "Life, health aur general insurance ko simple bhasha mein samjhein. Manoj Kumar Srivastava ke saath cover, premium, waiting periods aur exclusions par baat karein — bina kisi pressure ke.",
+    "trustLine": "LIC · TATA AIG Health & General · Star Health",
+    "primaryButtonText": "Call Manoj",
+    "whatsappButtonText": "WhatsApp par baat karein",
+    "consultButtonText": "Free guidance lein",
     "heroImage": "assets/manoj-suit.webp",
-    "badge1": "15 Years' Experience",
-    "badge2": "Direct Advisor Access",
-    "badge3": "Clear Policy Explanations"
+    "badge1": "15 saal ka experience",
+    "badge2": "Seedhi advisor se baat",
+    "badge3": "Policy ki shartein saaf-saaf"
   },
   "urgency": {
-    "headline": "Exploring ₹1 crore life cover? Start with eligibility, not a sales pitch.",
-    "subtext": "Discuss the level of protection you are considering. Actual eligibility, premium and policy issuance depend on the insurer's financial and medical underwriting, product rules and disclosures.",
-    "buttonText": "Discuss ₹1 Crore Cover Options"
+    "headline": "₹1 Crore tak ka life cover explore kar rahe hain?",
+    "subtext": "Pehle apni family ki zaroorat, income aur existing loans samjhein. Cover eligibility, premium aur policy approval insurer ke underwriting rules par depend karte hain — koi bhi amount guaranteed nahi hai.",
+    "buttonText": "₹1 Crore cover par baat karein"
   },
   "categories": {
-    "sectionTitle": "Choose the protection you want to explore",
-    "sectionSubtitle": "Start with the need that matters to you. Product eligibility, terms and availability depend on the insurer.",
+    "sectionTitle": "Aapko kis tarah ki suraksha chahiye?",
+    "sectionSubtitle": "Apni zaroorat chunein. Hum relevant policy features aur important conditions samajhne mein madad karenge.",
     "items": [
       {
         "icon": "shield",
         "title": "Life & Term Insurance",
-        "desc": "Explore family protection, including ₹1 crore cover options where eligible. Sum assured, premium duration, exclusions and underwriting depend on the insurer."
+        "desc": "Family income protection aur ₹1 crore tak ke cover options explore karein, subject to eligibility, income proof, medical underwriting and insurer rules."
       },
       {
         "icon": "medical",
         "title": "Health Insurance",
-        "desc": "Understand individual and family health cover, waiting periods, co-payments, room limits and exclusions."
+        "desc": "Individual aur family floater cover ke saath room rent, co-pay, waiting periods, exclusions aur network hospital conditions samjhein."
       },
       {
         "icon": "hospital",
-        "title": "Mediclaim & Senior Health",
-        "desc": "Discuss hospitalisation cover and age-related policy conditions with the relevant insurer."
+        "title": "Senior Citizen Health Cover",
+        "desc": "Senior family members ke liye age limits, pre-existing disease waiting periods, co-payments aur sub-limits discuss karein."
       },
       {
         "icon": "car",
-        "title": "Motor Insurance",
-        "desc": "Review motor insurance requirements, policy type, add-ons, deductibles and renewal options."
+        "title": "Motor & General Insurance",
+        "desc": "Car/bike insurance, third-party vs own-damage cover, add-ons, deductibles aur renewal requirements samjhein."
       },
       {
         "icon": "accident",
         "title": "Personal Accident Cover",
-        "desc": "Understand accident definitions, disability benefits, exclusions and policy limits."
+        "desc": "Accidental death aur disability benefits, definitions, exclusions aur claim documentation ke baare mein jaanein."
       },
       {
         "icon": "pension",
-        "title": "LIC Savings & Retirement Plans",
-        "desc": "Discuss eligible LIC insurance products and understand benefits, premium commitments and policy conditions."
+        "title": "LIC Life & Savings Policies",
+        "desc": "LIC ke eligible life insurance products ke premium commitments, benefits, maturity conditions aur policy wording review karein."
       }
     ]
   },
   "benefits": {
-    "sectionTitle": "A clearer way to make an insurance decision",
-    "sectionSubtitle": "Good advice is not pressure to buy. It is helping you understand what you are signing up for.",
+    "sectionTitle": "Insurance kharidne se pehle 6 baatein clear honi chahiye.",
+    "sectionSubtitle": "Sahi guidance ka matlab sirf policy bechna nahi — aapko policy samjha kar informed decision lene mein madad karna hai.",
     "items": [
       {
         "icon": "person",
-        "title": "Speak to the advisor",
-        "desc": "Discuss your needs directly with Manoj Kumar Srivastava."
+        "title": "Advisor se seedhi baat",
+        "desc": "Manoj Kumar Srivastava se apni family ki needs aur budget discuss karein."
       },
       {
         "icon": "eye",
-        "title": "Understand the fine print",
-        "desc": "Ask about exclusions, waiting periods, limits, premium commitments and claim conditions."
+        "title": "Fine print samjhein",
+        "desc": "Waiting periods, room rent limits, co-pay, exclusions aur premium terms par sawaal poochhein."
       },
       {
         "icon": "doc",
-        "title": "Know the documents",
-        "desc": "Get guidance on the information and documents the insurer may require."
+        "title": "Documents pe clarity",
+        "desc": "Application ke liye insurer ko kaunse documents aur disclosures chahiye, pehle samjhein."
       },
       {
         "icon": "badge",
-        "title": "15 years' experience",
-        "desc": "LIC, health and general insurance guidance."
+        "title": "15 saal ka experience",
+        "desc": "LIC, health aur general insurance se judi personal guidance."
       },
       {
         "icon": "heart",
-        "title": "Support after purchase",
-        "desc": "Understand servicing steps and where to contact the insurer for official decisions."
+        "title": "Policy ke baad bhi guidance",
+        "desc": "Renewal, servicing aur claim intimation ke official steps samajhne mein madad."
       },
       {
         "icon": "check",
-        "title": "Decide without pressure",
-        "desc": "Take time to review official policy documents before applying."
+        "title": "No-pressure decision",
+        "desc": "Official brochure aur policy wording padhkar apne time se faisla karein."
       }
     ]
   },
@@ -127,8 +127,8 @@
     "stat4Label": "Mandawali-based Advisor"
   },
   "testimonials": {
-    "sectionTitle": "A relationship built on clarity",
-    "sectionSubtitle": "We are collecting verified customer feedback. We do not publish invented reviews or ratings.",
+    "sectionTitle": "Trust banta hai sachchi baat aur achhi service se.",
+    "sectionSubtitle": "Verified customer feedback abhi publish nahi kiya gaya hai. Hum sirf asli aur permission ke saath share kiye gaye reviews hi dikhayenge.",
     "items": []
   },
   "claimAssistance": {
@@ -139,62 +139,62 @@
     "point3": "Final claim decision remains with the insurer"
   },
   "about": {
-    "sectionTitle": "Meet Manoj Kumar Srivastava",
-    "text": "Manoj Kumar Srivastava has 15 years of experience in insurance. Based in Mandawali, Delhi, he helps individuals and families understand life, health and general insurance options associated with LIC, TATA AIG General Insurance and Star Health. His approach is straightforward: understand the customer's need, explain relevant policy terms and help them make an informed decision.",
+    "sectionTitle": "Aapke local insurance advisor — Manoj Kumar Srivastava",
+    "text": "Manoj Kumar Srivastava ko insurance field mein 15 saal ka experience hai. Mandawali, East Delhi se woh individuals aur families ko LIC, TATA AIG Health & General Insurance aur Star Health se jude insurance options samajhne mein madad karte hain. Unka approach simple hai: pehle aapki zaroorat samajhna, phir policy ke benefits, limitations aur conditions explain karna — taaki aap informed decision le sakein.",
     "signatureName": "Manoj Kumar Srivastava",
-    "signatureRole": "Insurance Advisor · 15 Years' Experience"
+    "signatureRole": "Individual Insurance Advisor · 15 Years' Experience"
   },
   "faq": {
-    "sectionTitle": "Frequently Asked Questions",
+    "sectionTitle": "Policy lene se pehle yeh sawaal zaroor poochhein",
     "items": [
       {
-        "q": "Which insurance companies are mentioned on this website?",
-        "a": "LIC, TATA AIG General Insurance and Star Health and Allied Insurance."
+        "q": "Kya main ₹1 crore ka term cover le sakta hoon?",
+        "a": "₹1 crore cover kuch eligible applicants ke liye available ho sakta hai. Insurer age, income, occupation, health, existing cover aur financial underwriting ke basis par decision leta hai. Approval ya premium guaranteed nahi hai."
       },
       {
-        "q": "Can I explore a ₹1 crore life cover?",
-        "a": "A ₹1 crore sum assured may be available to eligible applicants. The insurer decides eligibility based on age, income, health, financial underwriting and product rules. It is not guaranteed."
+        "q": "Claim approve hone ki guarantee hai?",
+        "a": "Nahi. Claim ka final decision insurer policy wording, disclosures, exclusions aur applicable rules ke hisaab se leta hai. Koi advisor claim settlement guarantee nahi de sakta."
       },
       {
-        "q": "Does LIC offer mutual fund SIPs?",
-        "a": "LIC insurance policies and mutual fund SIPs are different financial products. This website focuses on insurance. Mutual fund distribution requires separate registration and authorisation."
+        "q": "Health policy mein room rent limit kyun check karni chahiye?",
+        "a": "Kuch policies mein room category ya daily room rent ki limit hoti hai. Limit se mehenga room lene par policy wording ke hisaab se proportionate deduction ya additional out-of-pocket expense ho sakta hai."
       },
       {
-        "q": "Will I receive a policy immediately?",
-        "a": "No fixed issuance time can be promised. The insurer reviews the application, documents, disclosures and underwriting before deciding whether to issue a policy."
+        "q": "LIC policy aur mutual fund SIP same hain?",
+        "a": "Nahi. LIC insurance policy aur mutual fund SIP alag financial products hain. Is website par insurance guidance di jaati hai. Mutual fund distribution ke liye alag registration/authorisation zaroori hota hai."
       },
       {
-        "q": "Who decides claims?",
-        "a": "The relevant insurance company assesses and decides claims under the policy wording and applicable rules. The advisor can help explain the process but cannot guarantee a claim outcome."
+        "q": "Online policy lena better hai ya advisor ke through?",
+        "a": "Dono valid routes hain. Online purchase convenient ho sakta hai; advisor policy features aur documentation samjhane mein help kar sakta hai. Hamesha premium, benefits aur exclusions compare karein."
       },
       {
-        "q": "Where is the advisor based?",
-        "a": "Mandawali, Delhi – 110092. Contact the advisor before visiting to confirm the exact meeting location."
+        "q": "Kya term plan maturity par paisa deta hai?",
+        "a": "Pure term insurance ka main purpose life protection hota hai; aam taur par survival par maturity amount nahi milta. Return-of-premium variants alag terms aur higher premium ke saath ho sakte hain."
       },
       {
-        "q": "Is buying online better than using an advisor?",
-        "a": "Online is a fair option. An advisor helps if you want explanation and paperwork support. Compare premium and features in both."
+        "q": "Policy issue hone mein kitna time lagega?",
+        "a": "Fixed timeline promise nahi ki ja sakti. Insurer application, medicals, documents aur underwriting review ke baad policy issue karne ka decision leta hai."
       },
       {
-        "q": "Do I get money back from a term plan?",
-        "a": "A pure term plan usually pays nothing at maturity. Return-of-premium plans exist but cost more."
+        "q": "Advisor ka office kahan hai?",
+        "a": "Advisor Mandawali, Delhi – 110092 mein based hain. Visit se pehle call karke exact meeting location aur availability confirm karein."
       },
       {
-        "q": "What if my claim is rejected?",
-        "a": "Disclose health and habits truthfully, pay premiums on time and read exclusions. The insurer decides claims; complaints go to the insurer first and then to the IRDAI grievance channel."
+        "q": "Premium kahan pay karna chahiye?",
+        "a": "Premium hamesha insurer ke official payment channel par hi pay karein aur official receipt lein. Kisi personal account mein premium transfer na karein."
       }
     ]
   },
   "callback": {
-    "sectionTitle": "Get guidance for your insurance needs",
-    "sectionSubtitle": "Tell us what kind of protection you are exploring. Your details will be placed into a WhatsApp message to the advisor so you can send the enquiry directly.",
+    "sectionTitle": "Apni family ke liye sahi cover samajhna hai?",
+    "sectionSubtitle": "Bas basic details share karein. WhatsApp mein enquiry draft khulega; Send dabane se pehle aap use review kar sakte hain.",
     "namePlaceholder": "Your full name",
     "phonePlaceholder": "10-digit mobile number",
     "interestPlaceholder": "Which insurance are you interested in?",
-    "buttonText": "Continue to WhatsApp"
+    "buttonText": "WhatsApp par enquiry bhejein"
   },
   "footer": {
-    "about": "Personal insurance guidance in Mandawali, Delhi, with 15 years of experience. Product availability and terms are determined by each insurer.",
+    "about": "Mandawali, East Delhi se personal insurance guidance. 15 saal ka experience. Policy eligibility, benefits, premium aur claims insurer ke rules aur policy wording ke adheen hain.",
     "copyrightText": "© 2026 Suraksha Mitra Insurance Services. All Rights Reserved."
   },
   "legal": {
