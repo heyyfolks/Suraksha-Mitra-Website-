@@ -47,7 +47,7 @@ function waLink(number, message){
 
 let CONTENT = null;
 
-async async function loadContent(){
+async function loadContent(){
   try {
     const res = await fetch('./content.json', { cache: 'no-store' });
     if (!res.ok) throw new Error('Unable to load site content: HTTP ' + res.status);
