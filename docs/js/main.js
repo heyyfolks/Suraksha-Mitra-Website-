@@ -47,10 +47,18 @@ function waLink(number, message){
 
 let CONTENT = null;
 
-async function loadContent(){
-  const res = await fetch('content.json', { cache: 'no-store' });
-  CONTENT = await res.json();
-  render(CONTENT);
+async async function loadContent(){
+  try {
+    const res = await fetch('./content.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error('Unable to load site content: HTTP ' + res.status);
+    CONTENT = await res.json();
+    render(CONTENT);
+  } catch (error) {
+    console.error('Suraksha Mitra content load failed:', error);
+    document.body.classList.add('content-load-error');
+    const hero = document.getElementById('hero');
+    if (hero) hero.innerHTML = '<div class="container"><div class="hero-copy"><span class="eyebrow">SURAKSHA MITRA · MANDAWALI, DELHI</span><h1>Insurance guidance you can understand.</h1><p>We are refreshing the website. Please call or WhatsApp the advisor for assistance.</p><a class="btn btn-gold btn-lg" href="tel:+917042664104">Call the advisor</a></div></div>';
+  }
 }
 
 function render(c){
