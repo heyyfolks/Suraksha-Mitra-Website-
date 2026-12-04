@@ -430,7 +430,8 @@ function render(c){
   document.getElementById('room').oninput = xray;
   xray();
 
-  observeReveals();\n  initGalleryMotion();
+  observeReveals();
+  initGalleryMotion();
 }
 
 function observeReveals(){
