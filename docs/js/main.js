@@ -328,7 +328,8 @@ function render(c){
     const cover = document.getElementById('cbCover').value;
     const contactTime = document.getElementById('cbTime').value;
     const msg = `NEW WEBSITE ENQUIRY — SURAKSHA MITRA\nName: ${name}\nPhone: ${phone}\nInsurance need: ${interest}\nCover range: ${cover}\nPreferred contact time: ${contactTime}\nSource: Website\nPlease contact me to discuss options. I understand that policy eligibility and terms are decided by the insurer.`;
-    if(!/^[6-9]\\d{9}$/.test(phone.replace(/\\D/g,''))){ alert('Please enter a valid 10-digit Indian mobile number.'); return; }\n    window.open(waLink(c.site.whatsapp, msg), '_blank', 'noopener,noreferrer');
+    if(!/^[6-9]\d{9}$/.test(phone.replace(/\D/g,''))){ alert('Please enter a valid 10-digit Indian mobile number.'); return; }
+    window.open(waLink(c.site.whatsapp, msg), '_blank', 'noopener,noreferrer');
   });
 
   // contact
