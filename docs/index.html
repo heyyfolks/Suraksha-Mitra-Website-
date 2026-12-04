@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261204-2">
+<link rel="stylesheet" href="css/style.css?v=20261204-3">
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -93,8 +93,9 @@
   <div id="stats" class="stats"></div>
   <section id="calculator">
     <div class="container calc">
-      <div class="section-head"><span class="eyebrow">Cover Calculator</span><h2>How much life cover might your family need?</h2><p>A rough estimate only. Inflation, age and income also matter, and eligibility is decided by the insurer.</p></div>
+      <div class="section-head"><span class="eyebrow">Cover Calculator</span><h2>How much life cover might your family need?</h2><p>A rough estimate only. Support years are counted only up to age 60. Inflation and income also matter, and eligibility is decided by the insurer.</p></div>
       <div class="form-card">
+        <div class="form-group"><label for="cAge">Your age</label><input id="cAge" type="number" min="18" max="65" value="32"></div>
         <div class="form-group"><label for="cExp">Yearly household expenses (₹)</label><input id="cExp" type="number" min="0" value="600000"></div>
         <div class="form-group"><label for="cYrs">Years of support needed</label><input id="cYrs" type="number" min="0" value="15"></div>
         <div class="form-group"><label for="cLoan">Outstanding loans (₹)</label><input id="cLoan" type="number" min="0" value="2000000"></div>
@@ -102,6 +103,28 @@
         <p class="calc-out" id="cOut" aria-live="polite"></p>
         <a class="btn btn-whatsapp btn-block btn-lg" id="cWa" target="_blank" rel="noopener">Discuss this on WhatsApp</a>
       </div>
+    </div>
+  </section>
+  <section id="xray" class="shield">
+    <div class="container calc">
+      <div class="section-head"><span class="eyebrow">Room Rent X-Ray</span><h2>Mehenga room, kam claim?</h2><p>Udaharan: policy ki room limit ₹5,000 per din aur room se jude kharch ₹2,00,000. Limit se mehenga room lene par yeh kharch bhi anupaat mein kat sakta hai.</p></div>
+      <label for="room">Aapne room liya, per din: <b id="roomv"></b></label>
+      <input id="room" type="range" min="5000" max="15000" step="500" value="10000">
+      <div class="xgrid"><div>In kharchon mein insurer<b id="paid"></b></div><div>Aapki jeb se<b id="own"></b></div></div>
+      <div class="xbar"><i id="xfill"></i></div>
+      <p class="xnote">Sirf samjhane ke liye. Room rent ka farak alag se dena hota hai. Har policy ke niyam alag hain.</p>
+      <a class="btn btn-whatsapp btn-block btn-lg" id="xwa" target="_blank" rel="noopener">Apni policy ki limit samjhein</a>
+    </div>
+  </section>
+  <section id="compare">
+    <div class="container calc">
+      <div class="section-head"><span class="eyebrow">Compare</span><h2>Online portal ya apna advisor?</h2></div>
+      <table class="cmp"><thead><tr><th></th><th>Online portal</th><th>Suraksha Mitra</th></tr></thead><tbody>
+        <tr><th>Kharidna</th><td>Khud, kabhi bhi</td><td>Saath samajhkar</td></tr>
+        <tr><th>Samjhana</th><td>Website, chat, call centre</td><td>Advisor se seedhi baat</td></tr>
+        <tr><th>Claim</th><td>Portal ya company support</td><td>Documents aur follow-up mein madad</td></tr>
+        <tr><th>Faisla</th><td>Insurer</td><td>Insurer</td></tr>
+      </tbody></table>
     </div>
   </section>
   <section id="steps">
@@ -134,6 +157,6 @@
   <a id="stickyWaLink" href="#" target="_blank" class="btn btn-whatsapp">💬 WhatsApp</a>
 </div>
 
-<script src="js/main.js?v=20261204-2"></script>
+<script src="js/main.js?v=20261204-3"></script>
 </body>
 </html>

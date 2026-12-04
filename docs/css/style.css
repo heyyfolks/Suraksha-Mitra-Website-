@@ -596,3 +596,9 @@ html,body{overflow-x:clip}
 .cat-card{transition:transform .25s,box-shadow .25s}.cat-card:hover{transform:translateY(-8px);box-shadow:0 22px 45px rgba(7,26,53,.16)}
 @media(max-width:760px){.shield-grid{grid-template-columns:1fr}.vid,.shield{padding:56px 0}}
 @media(prefers-reduced-motion:reduce){.umb{animation:none}}
+
+#xray input[type=range]{width:100%;min-height:44px;accent-color:#e2b246}
+.xgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.xgrid div{background:rgba(255,255,255,.08);border-radius:12px;padding:14px;text-align:center}.xgrid b{display:block;font-size:1.4rem;color:#f3d487}
+.xbar{height:16px;border-radius:9px;background:#b83a3a;overflow:hidden;margin:14px 0}.xbar i{display:block;height:100%;background:#29a870}
+#xray .section-head p{color:#d3deef}.xnote{font-size:.85rem;margin:0 0 16px;color:#d3deef}
+.cmp{width:100%;border-collapse:collapse}.cmp th,.cmp td{padding:12px 6px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top;font-size:.95rem}

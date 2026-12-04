@@ -170,6 +170,18 @@
       {
         "q": "Where is the advisor based?",
         "a": "Mandawali, Delhi – 110092. Contact the advisor before visiting to confirm the exact meeting location."
+      },
+      {
+        "q": "Is buying online better than using an advisor?",
+        "a": "Online is a fair option. An advisor helps if you want explanation and paperwork support. Compare premium and features in both."
+      },
+      {
+        "q": "Do I get money back from a term plan?",
+        "a": "A pure term plan usually pays nothing at maturity. Return-of-premium plans exist but cost more."
+      },
+      {
+        "q": "What if my claim is rejected?",
+        "a": "Disclose health and habits truthfully, pay premiums on time and read exclusions. The insurer decides claims; complaints go to the insurer first and then to the IRDAI grievance channel."
       }
     ]
   },

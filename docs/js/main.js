@@ -400,13 +400,26 @@ function render(c){
 
   const calc = ()=>{
     const v = id => Math.max(0, Number(document.getElementById(id).value) || 0);
-    const need = Math.max(0, v('cExp')*v('cYrs') + v('cLoan') - v('cSave'));
+    const yrs = v('cAge') ? Math.min(v('cYrs'), Math.max(0, 60 - v('cAge'))) : v('cYrs');
+    const need = Math.max(0, v('cExp')*yrs + v('cLoan') - v('cSave'));
     const txt = '₹' + need.toLocaleString('en-IN');
     document.getElementById('cOut').textContent = 'Estimated cover: ' + txt;
     document.getElementById('cWa').href = waLink(c.site.whatsapp, `Hello, the website calculator estimates about ${txt} of life cover for me. Please guide me.`);
   };
-  ['cExp','cYrs','cLoan','cSave'].forEach(id=> document.getElementById(id).oninput = calc);
+  ['cAge','cExp','cYrs','cLoan','cSave'].forEach(id=> document.getElementById(id).oninput = calc);
   calc();
+
+  const xray = ()=>{
+    const r = Number(document.getElementById('room').value), share = Math.min(1, 5000/r), paid = Math.round(200000*share);
+    const inr = n => '₹' + n.toLocaleString('en-IN');
+    document.getElementById('roomv').textContent = inr(r);
+    document.getElementById('paid').textContent = inr(paid);
+    document.getElementById('own').textContent = inr(200000 - paid);
+    document.getElementById('xfill').style.width = share*100 + '%';
+    document.getElementById('xwa').href = waLink(c.site.whatsapp, 'Namaste, mujhe health policy ki room rent limit samajhni hai.');
+  };
+  document.getElementById('room').oninput = xray;
+  xray();
 
   observeReveals();
 }
