@@ -11,7 +11,7 @@
     "businessHours": "Mon - Sat: 9:00 AM - 8:00 PM | Sunday: 10:00 AM - 2:00 PM",
     "logoText": "Suraksha Mitra",
     "favicon": "🛡️",
-    "metaDescription": "Understand life, health and general insurance with Manoj Kumar Srivastava, an insurance advisor with 15 years of experience in Mandawali, East Delhi. Explore LIC, Tata AIG and Star Health options.",
+    "metaDescription": "Understand life, health and general insurance with Manoj Kumar Srivastava, an insurance advisor with 15 years of experience in Mandawali, East Delhi. Explore LIC, TATA AIG Health & General Insurance and Star Health options.",
     "socialLinks": {
       "facebook": "",
       "instagram": "",
@@ -22,15 +22,15 @@
     "experienceYears": "15",
     "insurerPartners": [
       "Life Insurance Corporation of India (LIC)",
-      "TATA AIG General Insurance",
-      "Star Health and Allied Insurance"
+      "TATA AIG Health & General Insurance",
+      "Star Health and Allied Insurance Co. Ltd."
     ]
   },
   "hero": {
     "eyebrow": "MANDWALI, EAST DELHI · PERSONAL INSURANCE GUIDANCE",
     "headline": "Aapke parivaar ki suraksha. Faisla poori samajh ke saath.",
     "subheadline": "Life, health aur general insurance ko simple bhasha mein samjhein. Manoj Kumar Srivastava ke saath cover, premium, waiting periods aur exclusions par baat karein — bina kisi pressure ke.",
-    "trustLine": "LIC · TATA AIG Health & General · Star Health",
+    "trustLine": "LIC · TATA AIG Health & General Insurance · Star Health",
     "primaryButtonText": "Call Manoj",
     "whatsappButtonText": "WhatsApp par baat karein",
     "consultButtonText": "Free guidance lein",
